@@ -1,0 +1,1001 @@
+Booking_ID,Hotel_Name,Location,Check_In_Date,Check_Out_Date,Stay_Nights,Room_Type,Rate_Per_Night,Total_Spend,Guest_Rating,Payment_Method
+BK-10000,Grand Vista Resort,"Miami, FL",2026-01-07,2026-01-19,12,Suite,311.98,3743.76,2.0,Credit Card
+BK-10001,The Regency Suite,"Chicago, IL",2026-01-23,2026-02-02,10,Penthouse,523.22,5232.2,1.0,Debit Card
+BK-10002,Urban Nest Hotel,"New York, NY",2026-05-10,2026-05-20,10,Standard,119.29,1192.9,,Digital Wallet
+BK-10003,Urban Nest Hotel,"New York, NY",2026-04-25,2026-05-05,10,Suite,452.55,4525.5,1.0,Debit Card
+BK-10004,Alpine Lodge & Spa,"Denver, CO",2026-03-29,2026-04-03,5,Deluxe,172.32,861.6,3.0,Credit Card
+BK-10005,Grand Vista Resort,"Miami, FL",2026-04-08,2026-04-10,2,Suite,462.03,924.06,5.0,PayPal
+BK-10006,Grand Vista Resort,"Miami, FL",2026-07-06,2026-07-14,8,Standard,148.12,1184.96,4.0,Credit Card
+BK-10007,The Regency Suite,"Chicago, IL",2026-03-17,2026-03-31,14,Suite,394.76,5526.64,,Credit Card
+BK-10008,Grand Vista Resort,"Miami, FL",2026-06-19,2026-06-23,4,Suite,496.32,1985.28,2.0,Credit Card
+BK-10009,Alpine Lodge & Spa,"Denver, CO",2026-03-13,2026-03-21,8,Suite,291.5,2332.0,3.0,Debit Card
+BK-10010,Ocean Breeze Inn,"Los Angeles, CA",2026-06-29,2026-07-10,11,Standard,122.64,1349.04,2.0,Debit Card
+BK-10011,Urban Nest Hotel,"New York, NY",2026-04-29,2026-05-06,7,Suite,497.39,3481.73,,Debit Card
+BK-10012,Ocean Breeze Inn,"Los Angeles, CA",2026-07-16,2026-07-29,13,Standard,96.03,1248.39,1.0,PayPal
+BK-10013,Alpine Lodge & Spa,"Denver, CO",2026-03-10,2026-03-12,2,Deluxe,241.4,482.8,5.0,PayPal
+BK-10014,Urban Nest Hotel,"New York, NY",2026-06-17,2026-06-25,8,Penthouse,1119.39,8955.12,,Digital Wallet
+BK-10015,Urban Nest Hotel,"New York, NY",2026-03-09,2026-03-12,3,Deluxe,224.75,674.25,5.0,PayPal
+BK-10016,The Regency Suite,"Chicago, IL",2026-04-20,2026-04-30,10,Penthouse,754.04,7540.4,2.0,Digital Wallet
+BK-10017,Grand Vista Resort,"Miami, FL",2026-07-13,2026-07-14,1,Standard,90.7,90.7,2.0,Digital Wallet
+BK-10018,The Regency Suite,"Chicago, IL",2026-01-17,2026-01-24,7,Penthouse,917.53,6422.71,4.0,PayPal
+BK-10019,The Regency Suite,"Chicago, IL",2026-01-03,2026-01-14,11,Standard,127.72,1404.92,5.0,PayPal
+BK-10020,Ocean Breeze Inn,"Los Angeles, CA",2026-01-29,2026-02-03,5,Penthouse,611.55,3057.75,1.0,PayPal
+BK-10021,The Regency Suite,"Chicago, IL",2026-07-15,2026-07-18,3,Standard,140.94,422.82,3.0,Debit Card
+BK-10022,Urban Nest Hotel,"New York, NY",2026-04-06,2026-04-19,13,Deluxe,204.4,2657.2,5.0,Credit Card
+BK-10023,The Regency Suite,"Chicago, IL",2026-03-24,2026-04-01,8,Standard,87.83,702.64,3.0,PayPal
+BK-10024,Urban Nest Hotel,"New York, NY",2026-01-15,2026-01-19,4,Standard,86.0,344.0,4.0,Credit Card
+BK-10025,The Regency Suite,"Chicago, IL",2026-07-16,2026-07-19,3,Deluxe,216.32,648.96,5.0,Debit Card
+BK-10026,Ocean Breeze Inn,"Los Angeles, CA",2026-05-16,2026-05-30,14,Penthouse,1175.09,16451.26,5.0,Debit Card
+BK-10027,Ocean Breeze Inn,"Los Angeles, CA",2026-04-13,2026-04-24,11,Suite,360.09,3960.99,5.0,Digital Wallet
+BK-10028,Grand Vista Resort,"Miami, FL",2026-03-05,2026-03-09,4,Standard,103.67,414.68,5.0,Debit Card
+BK-10029,The Regency Suite,"Chicago, IL",2026-02-26,2026-02-27,1,Standard,129.55,129.55,1.0,Debit Card
+BK-10030,Grand Vista Resort,"Miami, FL",2026-01-09,2026-01-23,14,Suite,268.64,3760.96,2.0,PayPal
+BK-10031,Alpine Lodge & Spa,"Denver, CO",2026-02-24,2026-03-05,9,Deluxe,222.61,2003.49,5.0,Digital Wallet
+BK-10032,Urban Nest Hotel,"New York, NY",2026-07-20,2026-07-28,8,Penthouse,634.1,5072.8,1.0,Digital Wallet
+BK-10033,Ocean Breeze Inn,"Los Angeles, CA",2026-04-19,2026-04-26,7,Penthouse,1104.82,7733.74,1.0,Credit Card
+BK-10034,Grand Vista Resort,"Miami, FL",2026-04-14,2026-04-26,12,Suite,450.35,5404.2,1.0,Debit Card
+BK-10035,Urban Nest Hotel,"New York, NY",2026-02-18,2026-02-27,9,Penthouse,598.99,5390.91,2.0,PayPal
+BK-10036,Alpine Lodge & Spa,"Denver, CO",2026-03-05,2026-03-19,14,Standard,111.02,1554.28,5.0,Credit Card
+BK-10037,Grand Vista Resort,"Miami, FL",2026-06-16,2026-06-25,9,Standard,147.83,1330.47,2.0,Debit Card
+BK-10038,Alpine Lodge & Spa,"Denver, CO",2026-05-05,2026-05-13,8,Deluxe,236.6,1892.8,1.0,Debit Card
+BK-10039,Alpine Lodge & Spa,"Denver, CO",2026-01-01,2026-01-08,7,Suite,481.7,3371.9,4.0,PayPal
+BK-10040,Alpine Lodge & Spa,"Denver, CO",2026-06-28,2026-07-10,12,Penthouse,609.2,7310.4,3.0,Debit Card
+BK-10041,Grand Vista Resort,"Miami, FL",2026-05-29,2026-06-10,12,Standard,132.36,1588.32,1.0,Credit Card
+BK-10042,The Regency Suite,"Chicago, IL",2026-05-03,2026-05-12,9,Deluxe,156.63,1409.67,5.0,Credit Card
+BK-10043,Urban Nest Hotel,"New York, NY",2026-01-18,2026-01-28,10,Standard,127.26,1272.6,2.0,Digital Wallet
+BK-10044,Grand Vista Resort,"Miami, FL",2026-05-26,2026-05-30,4,Standard,123.36,493.44,4.0,PayPal
+BK-10045,Ocean Breeze Inn,"Los Angeles, CA",2026-02-22,2026-03-05,11,Suite,310.43,3414.73,4.0,Debit Card
+BK-10046,Ocean Breeze Inn,"Los Angeles, CA",2026-04-28,2026-05-04,6,Standard,80.65,483.9,5.0,Credit Card
+BK-10047,Grand Vista Resort,"Miami, FL",2026-05-18,2026-05-22,4,Suite,283.98,1135.92,3.0,Credit Card
+BK-10048,Urban Nest Hotel,"New York, NY",2026-04-05,2026-04-10,5,Deluxe,194.38,971.9,5.0,PayPal
+BK-10049,The Regency Suite,"Chicago, IL",2026-06-17,2026-06-26,9,Standard,126.75,1140.75,5.0,PayPal
+BK-10050,Grand Vista Resort,"Miami, FL",2026-02-04,2026-02-09,5,Standard,142.28,711.4,,Debit Card
+BK-10051,Ocean Breeze Inn,"Los Angeles, CA",2026-03-14,2026-03-24,10,Deluxe,222.04,2220.4,2.0,PayPal
+BK-10052,The Regency Suite,"Chicago, IL",2026-05-06,2026-05-11,5,Standard,86.46,432.3,4.0,PayPal
+BK-10053,Grand Vista Resort,"Miami, FL",2026-01-01,2026-01-07,6,Deluxe,214.07,1284.42,3.0,Debit Card
+BK-10054,Alpine Lodge & Spa,"Denver, CO",2026-05-22,2026-06-03,12,Penthouse,893.07,10716.84,1.0,Credit Card
+BK-10055,Urban Nest Hotel,"New York, NY",2026-05-20,2026-05-21,1,Suite,396.04,396.04,2.0,Digital Wallet
+BK-10056,Urban Nest Hotel,"New York, NY",2026-01-11,2026-01-16,5,Suite,474.85,2374.25,1.0,PayPal
+BK-10057,Urban Nest Hotel,"New York, NY",2026-06-24,2026-06-28,4,Standard,104.76,419.04,5.0,Digital Wallet
+BK-10058,The Regency Suite,"Chicago, IL",2026-07-11,2026-07-14,3,Deluxe,236.6,709.8,2.0,Digital Wallet
+BK-10059,Grand Vista Resort,"Miami, FL",2026-02-15,2026-02-27,12,Suite,445.81,5349.72,4.0,Debit Card
+BK-10060,Ocean Breeze Inn,"Los Angeles, CA",2026-02-10,2026-02-23,13,Standard,106.78,1388.14,1.0,Digital Wallet
+BK-10061,Urban Nest Hotel,"New York, NY",2026-02-21,2026-03-07,14,Penthouse,745.41,10435.74,2.0,Debit Card
+BK-10062,Grand Vista Resort,"Miami, FL",2026-06-18,2026-06-22,4,Penthouse,730.46,2921.84,1.0,PayPal
+BK-10063,Ocean Breeze Inn,"Los Angeles, CA",2026-06-14,2026-06-23,9,Penthouse,975.98,8783.82,5.0,PayPal
+BK-10064,Grand Vista Resort,"Miami, FL",2026-01-30,2026-02-04,5,Deluxe,208.48,1042.4,3.0,Credit Card
+BK-10065,Grand Vista Resort,"Miami, FL",2026-06-02,2026-06-09,7,Suite,432.41,3026.87,3.0,Digital Wallet
+BK-10066,The Regency Suite,"Chicago, IL",2026-05-11,2026-05-13,2,Penthouse,1129.75,2259.5,2.0,PayPal
+BK-10067,Grand Vista Resort,"Miami, FL",2026-07-01,2026-07-08,7,Standard,116.39,814.73,5.0,Debit Card
+BK-10068,Ocean Breeze Inn,"Los Angeles, CA",2026-04-21,2026-04-23,2,Suite,406.17,812.34,,Credit Card
+BK-10069,Ocean Breeze Inn,"Los Angeles, CA",2026-05-10,2026-05-15,5,Penthouse,729.0,3645.0,,PayPal
+BK-10070,The Regency Suite,"Chicago, IL",2026-02-02,2026-02-06,4,Penthouse,965.79,3863.16,4.0,Debit Card
+BK-10071,The Regency Suite,"Chicago, IL",2026-05-26,2026-05-31,5,Penthouse,884.01,4420.05,1.0,PayPal
+BK-10072,Ocean Breeze Inn,"Los Angeles, CA",2026-02-23,2026-03-02,7,Suite,366.78,2567.46,4.0,Debit Card
+BK-10073,The Regency Suite,"Chicago, IL",2026-05-02,2026-05-15,13,Deluxe,216.23,2810.99,3.0,PayPal
+BK-10074,Grand Vista Resort,"Miami, FL",2026-07-12,2026-07-16,4,Suite,306.94,1227.76,2.0,Debit Card
+BK-10075,Grand Vista Resort,"Miami, FL",2026-01-12,2026-01-16,4,Penthouse,928.28,3713.12,1.0,Digital Wallet
+BK-10076,Alpine Lodge & Spa,"Denver, CO",2026-06-11,2026-06-21,10,Deluxe,222.12,2221.2,4.0,Digital Wallet
+BK-10077,Alpine Lodge & Spa,"Denver, CO",2026-03-04,2026-03-07,3,Standard,142.49,427.47,1.0,Digital Wallet
+BK-10078,Urban Nest Hotel,"New York, NY",2026-02-15,2026-02-28,13,Penthouse,536.1,6969.3,2.0,Credit Card
+BK-10079,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-17,13,Penthouse,967.64,12579.32,5.0,PayPal
+BK-10080,Alpine Lodge & Spa,"Denver, CO",2026-06-06,2026-06-20,14,Penthouse,1081.57,15141.98,5.0,Digital Wallet
+BK-10081,Urban Nest Hotel,"New York, NY",2026-07-10,2026-07-24,14,Penthouse,815.6,11418.4,2.0,PayPal
+BK-10082,The Regency Suite,"Chicago, IL",2026-05-05,2026-05-16,11,Deluxe,178.19,1960.09,1.0,PayPal
+BK-10083,Urban Nest Hotel,"New York, NY",2026-03-11,2026-03-17,6,Suite,473.36,2840.16,1.0,Debit Card
+BK-10084,Urban Nest Hotel,"New York, NY",2026-03-01,2026-03-08,7,Deluxe,220.94,1546.58,1.0,Digital Wallet
+BK-10085,Alpine Lodge & Spa,"Denver, CO",2026-03-26,2026-04-04,9,Penthouse,791.63,7124.67,2.0,Digital Wallet
+BK-10086,Alpine Lodge & Spa,"Denver, CO",2026-07-17,2026-07-27,10,Standard,139.97,1399.7,5.0,Digital Wallet
+BK-10087,Alpine Lodge & Spa,"Denver, CO",2026-01-02,2026-01-08,6,Suite,438.62,2631.72,4.0,Debit Card
+BK-10088,Alpine Lodge & Spa,"Denver, CO",2026-02-26,2026-03-03,5,Penthouse,840.46,4202.3,4.0,PayPal
+BK-10089,Alpine Lodge & Spa,"Denver, CO",2026-07-05,2026-07-08,3,Penthouse,1143.76,3431.28,5.0,Credit Card
+BK-10090,Alpine Lodge & Spa,"Denver, CO",2026-06-01,2026-06-11,10,Standard,85.88,858.8,4.0,Debit Card
+BK-10091,Alpine Lodge & Spa,"Denver, CO",2026-02-16,2026-02-17,1,Suite,345.4,345.4,2.0,Digital Wallet
+BK-10092,Ocean Breeze Inn,"Los Angeles, CA",2026-03-28,2026-04-10,13,Penthouse,695.5,9041.5,4.0,PayPal
+BK-10093,Grand Vista Resort,"Miami, FL",2026-05-01,2026-05-02,1,Standard,149.99,149.99,3.0,Debit Card
+BK-10094,Grand Vista Resort,"Miami, FL",2026-07-19,2026-07-30,11,Standard,132.8,1460.8,2.0,Debit Card
+BK-10095,Grand Vista Resort,"Miami, FL",2026-06-09,2026-06-12,3,Deluxe,163.5,490.5,,Credit Card
+BK-10096,The Regency Suite,"Chicago, IL",2026-02-25,2026-03-05,8,Suite,441.96,3535.68,2.0,Credit Card
+BK-10097,Urban Nest Hotel,"New York, NY",2026-03-21,2026-03-23,2,Standard,145.02,290.04,5.0,Digital Wallet
+BK-10098,Alpine Lodge & Spa,"Denver, CO",2026-07-03,2026-07-07,4,Standard,121.45,485.8,,Debit Card
+BK-10099,Grand Vista Resort,"Miami, FL",2026-06-28,2026-07-11,13,Suite,462.72,6015.36,5.0,Credit Card
+BK-10100,The Regency Suite,"Chicago, IL",2026-07-20,2026-07-21,1,Suite,383.65,383.65,,PayPal
+BK-10101,Grand Vista Resort,"Miami, FL",2026-05-10,2026-05-21,11,Suite,254.15,2795.65,4.0,Digital Wallet
+BK-10102,Grand Vista Resort,"Miami, FL",2026-04-21,2026-04-27,6,Penthouse,995.41,5972.46,4.0,Debit Card
+BK-10103,The Regency Suite,"Chicago, IL",2026-06-16,2026-06-21,5,Penthouse,825.95,4129.75,,PayPal
+BK-10104,Ocean Breeze Inn,"Los Angeles, CA",2026-03-04,2026-03-18,14,Standard,99.52,1393.28,4.0,Debit Card
+BK-10105,Alpine Lodge & Spa,"Denver, CO",2026-05-26,2026-06-05,10,Penthouse,736.14,7361.4,4.0,PayPal
+BK-10106,Urban Nest Hotel,"New York, NY",2026-05-05,2026-05-09,4,Suite,449.66,1798.64,3.0,PayPal
+BK-10107,The Regency Suite,"Chicago, IL",2026-06-29,2026-07-04,5,Standard,116.16,580.8,2.0,Credit Card
+BK-10108,Urban Nest Hotel,"New York, NY",2026-07-04,2026-07-11,7,Penthouse,889.07,6223.49,2.0,Digital Wallet
+BK-10109,Alpine Lodge & Spa,"Denver, CO",2026-04-25,2026-05-08,13,Standard,86.51,1124.63,2.0,Digital Wallet
+BK-10110,Urban Nest Hotel,"New York, NY",2026-03-20,2026-03-31,11,Suite,368.84,4057.24,5.0,PayPal
+BK-10111,Alpine Lodge & Spa,"Denver, CO",2026-07-10,2026-07-19,9,Suite,338.6,3047.4,4.0,PayPal
+BK-10112,Ocean Breeze Inn,"Los Angeles, CA",2026-03-06,2026-03-10,4,Standard,130.49,521.96,3.0,Credit Card
+BK-10113,The Regency Suite,"Chicago, IL",2026-07-15,2026-07-27,12,Deluxe,169.96,2039.52,,Digital Wallet
+BK-10114,Ocean Breeze Inn,"Los Angeles, CA",2026-07-05,2026-07-15,10,Suite,495.15,4951.5,2.0,PayPal
+BK-10115,Urban Nest Hotel,"New York, NY",2026-04-03,2026-04-06,3,Suite,254.52,763.56,5.0,Debit Card
+BK-10116,Ocean Breeze Inn,"Los Angeles, CA",2026-01-12,2026-01-13,1,Suite,424.66,424.66,2.0,Digital Wallet
+BK-10117,Grand Vista Resort,"Miami, FL",2026-01-04,2026-01-14,10,Suite,367.88,3678.8,4.0,PayPal
+BK-10118,Urban Nest Hotel,"New York, NY",2026-01-14,2026-01-19,5,Penthouse,580.75,2903.75,1.0,Digital Wallet
+BK-10119,Alpine Lodge & Spa,"Denver, CO",2026-01-19,2026-01-29,10,Standard,90.62,906.2,5.0,PayPal
+BK-10120,Grand Vista Resort,"Miami, FL",2026-03-05,2026-03-07,2,Penthouse,924.82,1849.64,5.0,Debit Card
+BK-10121,The Regency Suite,"Chicago, IL",2026-04-08,2026-04-16,8,Penthouse,708.85,5670.8,5.0,Digital Wallet
+BK-10122,Ocean Breeze Inn,"Los Angeles, CA",2026-05-26,2026-06-05,10,Standard,122.67,1226.7,,Credit Card
+BK-10123,Urban Nest Hotel,"New York, NY",2026-06-10,2026-06-14,4,Suite,415.45,1661.8,2.0,Debit Card
+BK-10124,Urban Nest Hotel,"New York, NY",2026-05-22,2026-05-24,2,Deluxe,151.26,302.52,4.0,Digital Wallet
+BK-10125,Ocean Breeze Inn,"Los Angeles, CA",2026-01-09,2026-01-13,4,Suite,427.03,1708.12,,Digital Wallet
+BK-10126,Grand Vista Resort,"Miami, FL",2026-06-25,2026-06-29,4,Suite,447.17,1788.68,,Debit Card
+BK-10127,Alpine Lodge & Spa,"Denver, CO",2026-01-30,2026-02-08,9,Deluxe,215.12,1936.08,3.0,Debit Card
+BK-10128,Grand Vista Resort,"Miami, FL",2026-01-16,2026-01-19,3,Suite,399.17,1197.51,5.0,PayPal
+BK-10129,Alpine Lodge & Spa,"Denver, CO",2026-02-01,2026-02-09,8,Suite,425.23,3401.84,3.0,Digital Wallet
+BK-10130,Alpine Lodge & Spa,"Denver, CO",2026-01-21,2026-01-31,10,Standard,142.26,1422.6,,PayPal
+BK-10131,The Regency Suite,"Chicago, IL",2026-03-06,2026-03-07,1,Standard,96.02,96.02,,Credit Card
+BK-10132,Ocean Breeze Inn,"Los Angeles, CA",2026-05-28,2026-05-29,1,Deluxe,197.58,197.58,,Digital Wallet
+BK-10133,Ocean Breeze Inn,"Los Angeles, CA",2026-02-16,2026-02-26,10,Penthouse,944.71,9447.1,4.0,Credit Card
+BK-10134,Alpine Lodge & Spa,"Denver, CO",2026-03-31,2026-04-07,7,Suite,330.94,2316.58,1.0,Debit Card
+BK-10135,Ocean Breeze Inn,"Los Angeles, CA",2026-04-16,2026-04-28,12,Penthouse,702.46,8429.52,4.0,Credit Card
+BK-10136,Alpine Lodge & Spa,"Denver, CO",2026-01-23,2026-01-29,6,Suite,331.5,1989.0,4.0,Credit Card
+BK-10137,The Regency Suite,"Chicago, IL",2026-04-29,2026-05-06,7,Standard,93.13,651.91,3.0,Digital Wallet
+BK-10138,Alpine Lodge & Spa,"Denver, CO",2026-07-14,2026-07-15,1,Deluxe,177.44,177.44,2.0,PayPal
+BK-10139,Alpine Lodge & Spa,"Denver, CO",2026-06-28,2026-07-06,8,Standard,82.02,656.16,,Debit Card
+BK-10140,Urban Nest Hotel,"New York, NY",2026-03-21,2026-03-30,9,Standard,118.66,1067.94,1.0,Debit Card
+BK-10141,Grand Vista Resort,"Miami, FL",2026-04-29,2026-05-01,2,Deluxe,200.34,400.68,,PayPal
+BK-10142,The Regency Suite,"Chicago, IL",2026-06-30,2026-07-05,5,Penthouse,1084.47,5422.35,4.0,Debit Card
+BK-10143,Alpine Lodge & Spa,"Denver, CO",2026-05-22,2026-05-25,3,Penthouse,634.24,1902.72,5.0,Debit Card
+BK-10144,Grand Vista Resort,"Miami, FL",2026-03-12,2026-03-25,13,Penthouse,738.57,9601.41,5.0,PayPal
+BK-10145,Grand Vista Resort,"Miami, FL",2026-03-14,2026-03-26,12,Suite,459.53,5514.36,5.0,Digital Wallet
+BK-10146,Urban Nest Hotel,"New York, NY",2026-04-25,2026-05-04,9,Penthouse,742.24,6680.16,5.0,Digital Wallet
+BK-10147,Alpine Lodge & Spa,"Denver, CO",2026-03-24,2026-04-07,14,Deluxe,248.1,3473.4,2.0,Digital Wallet
+BK-10148,Urban Nest Hotel,"New York, NY",2026-07-18,2026-07-25,7,Standard,102.27,715.89,4.0,Digital Wallet
+BK-10149,Alpine Lodge & Spa,"Denver, CO",2026-06-19,2026-07-02,13,Deluxe,200.04,2600.52,1.0,Debit Card
+BK-10150,The Regency Suite,"Chicago, IL",2026-06-01,2026-06-07,6,Standard,141.19,847.14,4.0,Credit Card
+BK-10151,The Regency Suite,"Chicago, IL",2026-04-27,2026-04-28,1,Deluxe,191.59,191.59,,Debit Card
+BK-10152,Grand Vista Resort,"Miami, FL",2026-05-01,2026-05-14,13,Suite,335.3,4358.9,,Digital Wallet
+BK-10153,Grand Vista Resort,"Miami, FL",2026-03-26,2026-04-09,14,Penthouse,1167.94,16351.16,,Digital Wallet
+BK-10154,The Regency Suite,"Chicago, IL",2026-01-10,2026-01-20,10,Standard,96.43,964.3,,PayPal
+BK-10155,Urban Nest Hotel,"New York, NY",2026-07-11,2026-07-13,2,Penthouse,1184.86,2369.72,,Credit Card
+BK-10156,Alpine Lodge & Spa,"Denver, CO",2026-02-12,2026-02-24,12,Suite,475.95,5711.4,1.0,PayPal
+BK-10157,Grand Vista Resort,"Miami, FL",2026-03-17,2026-03-23,6,Suite,358.24,2149.44,2.0,Digital Wallet
+BK-10158,The Regency Suite,"Chicago, IL",2026-06-24,2026-07-07,13,Deluxe,167.83,2181.79,1.0,Digital Wallet
+BK-10159,The Regency Suite,"Chicago, IL",2026-06-24,2026-06-28,4,Penthouse,1139.07,4556.28,2.0,Debit Card
+BK-10160,Alpine Lodge & Spa,"Denver, CO",2026-06-13,2026-06-18,5,Penthouse,679.47,3397.35,1.0,Digital Wallet
+BK-10161,Ocean Breeze Inn,"Los Angeles, CA",2026-06-23,2026-07-02,9,Deluxe,158.31,1424.79,3.0,PayPal
+BK-10162,Alpine Lodge & Spa,"Denver, CO",2026-06-26,2026-07-01,5,Penthouse,1091.87,5459.35,2.0,Digital Wallet
+BK-10163,Alpine Lodge & Spa,"Denver, CO",2026-01-28,2026-02-01,4,Penthouse,900.77,3603.08,5.0,PayPal
+BK-10164,Ocean Breeze Inn,"Los Angeles, CA",2026-01-06,2026-01-20,14,Penthouse,692.86,9700.04,5.0,Credit Card
+BK-10165,The Regency Suite,"Chicago, IL",2026-07-10,2026-07-18,8,Suite,444.16,3553.28,2.0,PayPal
+BK-10166,Urban Nest Hotel,"New York, NY",2026-06-12,2026-06-16,4,Suite,419.76,1679.04,,Debit Card
+BK-10167,Grand Vista Resort,"Miami, FL",2026-06-10,2026-06-21,11,Standard,101.63,1117.93,4.0,Credit Card
+BK-10168,The Regency Suite,"Chicago, IL",2026-04-04,2026-04-16,12,Deluxe,159.92,1919.04,3.0,PayPal
+BK-10169,Alpine Lodge & Spa,"Denver, CO",2026-02-14,2026-02-18,4,Deluxe,228.86,915.44,3.0,PayPal
+BK-10170,Urban Nest Hotel,"New York, NY",2026-03-07,2026-03-21,14,Penthouse,1177.2,16480.8,3.0,PayPal
+BK-10171,Grand Vista Resort,"Miami, FL",2026-04-30,2026-05-02,2,Deluxe,225.66,451.32,2.0,Digital Wallet
+BK-10172,The Regency Suite,"Chicago, IL",2026-04-04,2026-04-06,2,Penthouse,510.73,1021.46,5.0,Credit Card
+BK-10173,Alpine Lodge & Spa,"Denver, CO",2026-04-05,2026-04-16,11,Suite,396.56,4362.16,,PayPal
+BK-10174,Grand Vista Resort,"Miami, FL",2026-06-22,2026-06-26,4,Penthouse,518.49,2073.96,5.0,PayPal
+BK-10175,The Regency Suite,"Chicago, IL",2026-02-26,2026-03-09,11,Standard,124.48,1369.28,4.0,PayPal
+BK-10176,Alpine Lodge & Spa,"Denver, CO",2026-01-30,2026-02-02,3,Standard,146.24,438.72,3.0,Digital Wallet
+BK-10177,Grand Vista Resort,"Miami, FL",2026-01-25,2026-01-29,4,Deluxe,189.48,757.92,3.0,Digital Wallet
+BK-10178,The Regency Suite,"Chicago, IL",2026-07-10,2026-07-22,12,Deluxe,238.66,2863.92,,Credit Card
+BK-10179,Alpine Lodge & Spa,"Denver, CO",2026-06-07,2026-06-14,7,Suite,259.15,1814.05,3.0,Debit Card
+BK-10180,Alpine Lodge & Spa,"Denver, CO",2026-04-24,2026-04-28,4,Suite,275.74,1102.96,,PayPal
+BK-10181,The Regency Suite,"Chicago, IL",2026-06-15,2026-06-21,6,Standard,107.87,647.22,2.0,Credit Card
+BK-10182,Alpine Lodge & Spa,"Denver, CO",2026-01-24,2026-02-04,11,Deluxe,214.53,2359.83,5.0,Credit Card
+BK-10183,Grand Vista Resort,"Miami, FL",2026-03-27,2026-03-31,4,Deluxe,228.91,915.64,2.0,Credit Card
+BK-10184,The Regency Suite,"Chicago, IL",2026-02-23,2026-03-05,10,Deluxe,231.49,2314.9,2.0,PayPal
+BK-10185,Urban Nest Hotel,"New York, NY",2026-06-02,2026-06-03,1,Suite,464.74,464.74,2.0,Debit Card
+BK-10186,The Regency Suite,"Chicago, IL",2026-03-06,2026-03-19,13,Deluxe,161.88,2104.44,1.0,Debit Card
+BK-10187,Grand Vista Resort,"Miami, FL",2026-04-02,2026-04-15,13,Deluxe,209.3,2720.9,1.0,Debit Card
+BK-10188,Ocean Breeze Inn,"Los Angeles, CA",2026-01-14,2026-01-17,3,Penthouse,868.73,2606.19,,Credit Card
+BK-10189,Alpine Lodge & Spa,"Denver, CO",2026-04-25,2026-05-08,13,Suite,378.8,4924.4,1.0,Digital Wallet
+BK-10190,The Regency Suite,"Chicago, IL",2026-02-26,2026-03-08,10,Standard,130.91,1309.1,,PayPal
+BK-10191,Alpine Lodge & Spa,"Denver, CO",2026-06-14,2026-06-15,1,Standard,149.9,149.9,4.0,Digital Wallet
+BK-10192,Grand Vista Resort,"Miami, FL",2026-05-06,2026-05-18,12,Penthouse,552.37,6628.44,1.0,PayPal
+BK-10193,The Regency Suite,"Chicago, IL",2026-02-07,2026-02-09,2,Deluxe,178.23,356.46,,PayPal
+BK-10194,Alpine Lodge & Spa,"Denver, CO",2026-06-02,2026-06-11,9,Suite,363.98,3275.82,5.0,Digital Wallet
+BK-10195,Grand Vista Resort,"Miami, FL",2026-06-29,2026-07-01,2,Deluxe,193.58,387.16,2.0,Digital Wallet
+BK-10196,Ocean Breeze Inn,"Los Angeles, CA",2026-04-27,2026-05-04,7,Penthouse,1011.0,7077.0,3.0,Digital Wallet
+BK-10197,Ocean Breeze Inn,"Los Angeles, CA",2026-06-20,2026-06-25,5,Suite,488.44,2442.2,,Digital Wallet
+BK-10198,Grand Vista Resort,"Miami, FL",2026-01-24,2026-02-07,14,Standard,86.53,1211.42,1.0,PayPal
+BK-10199,Urban Nest Hotel,"New York, NY",2026-05-23,2026-05-24,1,Suite,417.83,417.83,4.0,PayPal
+BK-10200,Alpine Lodge & Spa,"Denver, CO",2026-07-04,2026-07-05,1,Suite,400.5,400.5,3.0,Credit Card
+BK-10201,The Regency Suite,"Chicago, IL",2026-05-10,2026-05-14,4,Deluxe,216.02,864.08,2.0,Credit Card
+BK-10202,Ocean Breeze Inn,"Los Angeles, CA",2026-05-23,2026-05-29,6,Standard,133.38,800.28,5.0,Debit Card
+BK-10203,Alpine Lodge & Spa,"Denver, CO",2026-05-24,2026-06-06,13,Standard,122.63,1594.19,,PayPal
+BK-10204,Grand Vista Resort,"Miami, FL",2026-02-16,2026-02-21,5,Suite,480.46,2402.3,3.0,Credit Card
+BK-10205,Urban Nest Hotel,"New York, NY",2026-02-06,2026-02-16,10,Penthouse,549.64,5496.4,,Credit Card
+BK-10206,Grand Vista Resort,"Miami, FL",2026-07-11,2026-07-20,9,Deluxe,188.24,1694.16,4.0,PayPal
+BK-10207,Urban Nest Hotel,"New York, NY",2026-04-05,2026-04-10,5,Suite,444.43,2222.15,5.0,Credit Card
+BK-10208,Grand Vista Resort,"Miami, FL",2026-02-09,2026-02-12,3,Standard,127.18,381.54,3.0,Digital Wallet
+BK-10209,Alpine Lodge & Spa,"Denver, CO",2026-05-05,2026-05-15,10,Penthouse,790.51,7905.1,2.0,Credit Card
+BK-10210,Ocean Breeze Inn,"Los Angeles, CA",2026-04-21,2026-04-23,2,Suite,419.88,839.76,5.0,Digital Wallet
+BK-10211,The Regency Suite,"Chicago, IL",2026-06-20,2026-06-25,5,Standard,95.44,477.2,5.0,Credit Card
+BK-10212,Grand Vista Resort,"Miami, FL",2026-02-22,2026-02-27,5,Deluxe,226.97,1134.85,3.0,PayPal
+BK-10213,Ocean Breeze Inn,"Los Angeles, CA",2026-01-31,2026-02-01,1,Penthouse,1023.16,1023.16,2.0,Debit Card
+BK-10214,Alpine Lodge & Spa,"Denver, CO",2026-05-17,2026-05-29,12,Deluxe,200.53,2406.36,,PayPal
+BK-10215,Grand Vista Resort,"Miami, FL",2026-04-12,2026-04-26,14,Standard,110.54,1547.56,4.0,Credit Card
+BK-10216,Ocean Breeze Inn,"Los Angeles, CA",2026-05-28,2026-06-04,7,Penthouse,996.94,6978.58,4.0,PayPal
+BK-10217,Grand Vista Resort,"Miami, FL",2026-04-14,2026-04-15,1,Suite,293.8,293.8,5.0,Digital Wallet
+BK-10218,Ocean Breeze Inn,"Los Angeles, CA",2026-01-23,2026-01-30,7,Standard,97.03,679.21,5.0,Digital Wallet
+BK-10219,The Regency Suite,"Chicago, IL",2026-01-21,2026-01-28,7,Suite,436.71,3056.97,2.0,PayPal
+BK-10220,Urban Nest Hotel,"New York, NY",2026-01-20,2026-01-29,9,Standard,117.14,1054.26,2.0,PayPal
+BK-10221,Ocean Breeze Inn,"Los Angeles, CA",2026-07-06,2026-07-20,14,Deluxe,174.39,2441.46,2.0,PayPal
+BK-10222,Urban Nest Hotel,"New York, NY",2026-02-14,2026-02-24,10,Deluxe,226.26,2262.6,,Credit Card
+BK-10223,Urban Nest Hotel,"New York, NY",2026-07-17,2026-07-28,11,Penthouse,825.3,9078.3,5.0,Digital Wallet
+BK-10224,The Regency Suite,"Chicago, IL",2026-06-14,2026-06-25,11,Suite,466.2,5128.2,,PayPal
+BK-10225,Urban Nest Hotel,"New York, NY",2026-04-23,2026-04-25,2,Penthouse,810.1,1620.2,3.0,PayPal
+BK-10226,The Regency Suite,"Chicago, IL",2026-01-15,2026-01-21,6,Standard,101.73,610.38,4.0,Credit Card
+BK-10227,Grand Vista Resort,"Miami, FL",2026-04-05,2026-04-19,14,Suite,270.11,3781.54,1.0,Digital Wallet
+BK-10228,Alpine Lodge & Spa,"Denver, CO",2026-05-29,2026-06-07,9,Standard,111.48,1003.32,5.0,Debit Card
+BK-10229,Ocean Breeze Inn,"Los Angeles, CA",2026-06-04,2026-06-12,8,Deluxe,245.81,1966.48,4.0,Credit Card
+BK-10230,Ocean Breeze Inn,"Los Angeles, CA",2026-07-02,2026-07-04,2,Deluxe,154.88,309.76,,Digital Wallet
+BK-10231,Alpine Lodge & Spa,"Denver, CO",2026-05-15,2026-05-24,9,Deluxe,187.03,1683.27,3.0,Digital Wallet
+BK-10232,Alpine Lodge & Spa,"Denver, CO",2026-07-18,2026-07-24,6,Standard,135.25,811.5,,PayPal
+BK-10233,Grand Vista Resort,"Miami, FL",2026-03-26,2026-03-28,2,Penthouse,699.62,1399.24,,Debit Card
+BK-10234,Ocean Breeze Inn,"Los Angeles, CA",2026-01-21,2026-01-31,10,Deluxe,241.76,2417.6,3.0,Digital Wallet
+BK-10235,Urban Nest Hotel,"New York, NY",2026-06-02,2026-06-14,12,Standard,101.67,1220.04,4.0,PayPal
+BK-10236,Urban Nest Hotel,"New York, NY",2026-06-21,2026-07-03,12,Standard,125.22,1502.64,4.0,PayPal
+BK-10237,Grand Vista Resort,"Miami, FL",2026-04-03,2026-04-08,5,Deluxe,245.17,1225.85,3.0,Digital Wallet
+BK-10238,Urban Nest Hotel,"New York, NY",2026-02-27,2026-03-02,3,Deluxe,158.64,475.92,1.0,Credit Card
+BK-10239,Ocean Breeze Inn,"Los Angeles, CA",2026-07-16,2026-07-26,10,Deluxe,210.13,2101.3,2.0,Debit Card
+BK-10240,Urban Nest Hotel,"New York, NY",2026-06-27,2026-07-10,13,Deluxe,222.4,2891.2,1.0,Digital Wallet
+BK-10241,Ocean Breeze Inn,"Los Angeles, CA",2026-06-23,2026-07-05,12,Deluxe,246.99,2963.88,5.0,PayPal
+BK-10242,Alpine Lodge & Spa,"Denver, CO",2026-03-01,2026-03-10,9,Deluxe,181.64,1634.76,4.0,Debit Card
+BK-10243,Ocean Breeze Inn,"Los Angeles, CA",2026-06-23,2026-07-03,10,Penthouse,823.71,8237.1,3.0,Digital Wallet
+BK-10244,The Regency Suite,"Chicago, IL",2026-05-16,2026-05-23,7,Deluxe,231.87,1623.09,5.0,Debit Card
+BK-10245,Ocean Breeze Inn,"Los Angeles, CA",2026-01-14,2026-01-25,11,Penthouse,1112.01,12232.11,5.0,Credit Card
+BK-10246,The Regency Suite,"Chicago, IL",2026-02-01,2026-02-06,5,Standard,133.42,667.1,3.0,Digital Wallet
+BK-10247,The Regency Suite,"Chicago, IL",2026-02-07,2026-02-21,14,Penthouse,565.11,7911.54,2.0,Digital Wallet
+BK-10248,Ocean Breeze Inn,"Los Angeles, CA",2026-01-07,2026-01-14,7,Standard,107.75,754.25,3.0,Debit Card
+BK-10249,Alpine Lodge & Spa,"Denver, CO",2026-01-21,2026-01-27,6,Deluxe,153.79,922.74,1.0,PayPal
+BK-10250,Urban Nest Hotel,"New York, NY",2026-02-05,2026-02-06,1,Suite,479.43,479.43,4.0,Debit Card
+BK-10251,Alpine Lodge & Spa,"Denver, CO",2026-04-25,2026-05-05,10,Standard,143.41,1434.1,1.0,PayPal
+BK-10252,Urban Nest Hotel,"New York, NY",2026-02-08,2026-02-17,9,Penthouse,578.72,5208.48,3.0,Debit Card
+BK-10253,Ocean Breeze Inn,"Los Angeles, CA",2026-02-01,2026-02-02,1,Deluxe,192.56,192.56,5.0,Digital Wallet
+BK-10254,Grand Vista Resort,"Miami, FL",2026-01-29,2026-02-12,14,Penthouse,918.12,12853.68,1.0,Debit Card
+BK-10255,Urban Nest Hotel,"New York, NY",2026-03-16,2026-03-23,7,Standard,123.04,861.28,2.0,Digital Wallet
+BK-10256,Urban Nest Hotel,"New York, NY",2026-06-20,2026-07-01,11,Standard,116.64,1283.04,3.0,Credit Card
+BK-10257,The Regency Suite,"Chicago, IL",2026-05-20,2026-05-29,9,Standard,107.33,965.97,4.0,Credit Card
+BK-10258,Alpine Lodge & Spa,"Denver, CO",2026-04-06,2026-04-11,5,Standard,105.0,525.0,1.0,PayPal
+BK-10259,Urban Nest Hotel,"New York, NY",2026-07-07,2026-07-18,11,Standard,134.01,1474.11,,PayPal
+BK-10260,Urban Nest Hotel,"New York, NY",2026-01-12,2026-01-18,6,Suite,453.56,2721.36,2.0,Digital Wallet
+BK-10261,Alpine Lodge & Spa,"Denver, CO",2026-06-11,2026-06-14,3,Deluxe,157.25,471.75,4.0,Credit Card
+BK-10262,Ocean Breeze Inn,"Los Angeles, CA",2026-02-21,2026-02-22,1,Deluxe,238.69,238.69,3.0,PayPal
+BK-10263,The Regency Suite,"Chicago, IL",2026-04-12,2026-04-26,14,Penthouse,678.07,9492.98,,Debit Card
+BK-10264,Ocean Breeze Inn,"Los Angeles, CA",2026-04-02,2026-04-16,14,Standard,140.61,1968.54,3.0,PayPal
+BK-10265,Grand Vista Resort,"Miami, FL",2026-04-05,2026-04-12,7,Penthouse,1020.57,7143.99,4.0,PayPal
+BK-10266,Urban Nest Hotel,"New York, NY",2026-05-08,2026-05-20,12,Penthouse,757.78,9093.36,5.0,PayPal
+BK-10267,Grand Vista Resort,"Miami, FL",2026-07-06,2026-07-13,7,Standard,110.14,770.98,2.0,PayPal
+BK-10268,Ocean Breeze Inn,"Los Angeles, CA",2026-01-27,2026-01-29,2,Suite,415.57,831.14,3.0,Digital Wallet
+BK-10269,The Regency Suite,"Chicago, IL",2026-07-03,2026-07-10,7,Deluxe,219.29,1535.03,3.0,Digital Wallet
+BK-10270,Grand Vista Resort,"Miami, FL",2026-07-06,2026-07-20,14,Suite,404.1,5657.4,4.0,PayPal
+BK-10271,Grand Vista Resort,"Miami, FL",2026-01-20,2026-01-31,11,Penthouse,754.95,8304.45,,Debit Card
+BK-10272,Grand Vista Resort,"Miami, FL",2026-02-06,2026-02-20,14,Penthouse,525.32,7354.48,1.0,Debit Card
+BK-10273,Ocean Breeze Inn,"Los Angeles, CA",2026-04-03,2026-04-10,7,Standard,122.36,856.52,,Digital Wallet
+BK-10274,Ocean Breeze Inn,"Los Angeles, CA",2026-04-06,2026-04-14,8,Standard,120.17,961.36,5.0,PayPal
+BK-10275,Alpine Lodge & Spa,"Denver, CO",2026-03-22,2026-04-02,11,Suite,313.15,3444.65,1.0,Credit Card
+BK-10276,Urban Nest Hotel,"New York, NY",2026-05-08,2026-05-17,9,Penthouse,1139.57,10256.13,1.0,PayPal
+BK-10277,Ocean Breeze Inn,"Los Angeles, CA",2026-06-30,2026-07-08,8,Deluxe,249.64,1997.12,3.0,Digital Wallet
+BK-10278,Urban Nest Hotel,"New York, NY",2026-02-01,2026-02-04,3,Standard,111.64,334.92,,Digital Wallet
+BK-10279,Grand Vista Resort,"Miami, FL",2026-06-24,2026-07-08,14,Suite,417.29,5842.06,,Credit Card
+BK-10280,The Regency Suite,"Chicago, IL",2026-05-19,2026-05-24,5,Suite,462.99,2314.95,,Debit Card
+BK-10281,Ocean Breeze Inn,"Los Angeles, CA",2026-05-11,2026-05-15,4,Standard,148.96,595.84,2.0,Debit Card
+BK-10282,Alpine Lodge & Spa,"Denver, CO",2026-01-07,2026-01-13,6,Suite,367.38,2204.28,5.0,Debit Card
+BK-10283,The Regency Suite,"Chicago, IL",2026-01-23,2026-01-25,2,Suite,350.14,700.28,,Digital Wallet
+BK-10284,The Regency Suite,"Chicago, IL",2026-04-16,2026-04-29,13,Penthouse,1076.51,13994.63,1.0,Debit Card
+BK-10285,Ocean Breeze Inn,"Los Angeles, CA",2026-06-14,2026-06-16,2,Penthouse,826.62,1653.24,5.0,PayPal
+BK-10286,Urban Nest Hotel,"New York, NY",2026-07-19,2026-07-28,9,Deluxe,227.01,2043.09,2.0,Digital Wallet
+BK-10287,The Regency Suite,"Chicago, IL",2026-01-15,2026-01-29,14,Standard,116.27,1627.78,3.0,Debit Card
+BK-10288,Urban Nest Hotel,"New York, NY",2026-03-24,2026-04-05,12,Deluxe,185.26,2223.12,5.0,PayPal
+BK-10289,Grand Vista Resort,"Miami, FL",2026-03-06,2026-03-10,4,Suite,282.17,1128.68,3.0,Credit Card
+BK-10290,The Regency Suite,"Chicago, IL",2026-06-14,2026-06-17,3,Deluxe,167.95,503.85,5.0,PayPal
+BK-10291,The Regency Suite,"Chicago, IL",2026-01-11,2026-01-25,14,Standard,85.69,1199.66,,PayPal
+BK-10292,Urban Nest Hotel,"New York, NY",2026-07-16,2026-07-26,10,Penthouse,933.06,9330.6,1.0,Digital Wallet
+BK-10293,The Regency Suite,"Chicago, IL",2026-03-16,2026-03-27,11,Suite,371.25,4083.75,,Digital Wallet
+BK-10294,Ocean Breeze Inn,"Los Angeles, CA",2026-04-27,2026-04-29,2,Standard,91.07,182.14,4.0,Digital Wallet
+BK-10295,Alpine Lodge & Spa,"Denver, CO",2026-02-22,2026-02-28,6,Deluxe,181.95,1091.7,,PayPal
+BK-10296,Ocean Breeze Inn,"Los Angeles, CA",2026-04-13,2026-04-16,3,Suite,379.23,1137.69,1.0,PayPal
+BK-10297,Urban Nest Hotel,"New York, NY",2026-04-30,2026-05-02,2,Suite,362.95,725.9,2.0,Credit Card
+BK-10298,Grand Vista Resort,"Miami, FL",2026-03-16,2026-03-23,7,Penthouse,674.54,4721.78,2.0,PayPal
+BK-10299,The Regency Suite,"Chicago, IL",2026-07-04,2026-07-10,6,Deluxe,226.55,1359.3,4.0,Digital Wallet
+BK-10300,Alpine Lodge & Spa,"Denver, CO",2026-03-20,2026-03-28,8,Standard,86.3,690.4,4.0,Digital Wallet
+BK-10301,Urban Nest Hotel,"New York, NY",2026-02-25,2026-03-07,10,Suite,263.12,2631.2,3.0,Digital Wallet
+BK-10302,The Regency Suite,"Chicago, IL",2026-06-17,2026-06-28,11,Penthouse,700.74,7708.14,1.0,Credit Card
+BK-10303,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-09,5,Suite,441.2,2206.0,3.0,Credit Card
+BK-10304,Alpine Lodge & Spa,"Denver, CO",2026-01-14,2026-01-24,10,Deluxe,186.89,1868.9,3.0,Credit Card
+BK-10305,Alpine Lodge & Spa,"Denver, CO",2026-05-10,2026-05-18,8,Suite,456.5,3652.0,5.0,Credit Card
+BK-10306,Urban Nest Hotel,"New York, NY",2026-01-25,2026-02-01,7,Suite,448.93,3142.51,3.0,PayPal
+BK-10307,Urban Nest Hotel,"New York, NY",2026-02-20,2026-03-02,10,Penthouse,850.55,8505.5,1.0,Credit Card
+BK-10308,Urban Nest Hotel,"New York, NY",2026-07-02,2026-07-08,6,Penthouse,864.01,5184.06,2.0,Debit Card
+BK-10309,Ocean Breeze Inn,"Los Angeles, CA",2026-06-06,2026-06-12,6,Deluxe,189.9,1139.4,5.0,PayPal
+BK-10310,The Regency Suite,"Chicago, IL",2026-03-28,2026-04-06,9,Penthouse,996.41,8967.69,3.0,Digital Wallet
+BK-10311,Grand Vista Resort,"Miami, FL",2026-04-05,2026-04-11,6,Standard,148.59,891.54,5.0,PayPal
+BK-10312,Grand Vista Resort,"Miami, FL",2026-06-02,2026-06-10,8,Suite,491.8,3934.4,5.0,Debit Card
+BK-10313,Grand Vista Resort,"Miami, FL",2026-05-30,2026-06-07,8,Deluxe,202.9,1623.2,,Digital Wallet
+BK-10314,Urban Nest Hotel,"New York, NY",2026-06-24,2026-06-28,4,Standard,120.08,480.32,,Credit Card
+BK-10315,Urban Nest Hotel,"New York, NY",2026-01-05,2026-01-13,8,Suite,355.28,2842.24,4.0,Debit Card
+BK-10316,Alpine Lodge & Spa,"Denver, CO",2026-05-09,2026-05-22,13,Penthouse,1111.1,14444.3,,Credit Card
+BK-10317,Urban Nest Hotel,"New York, NY",2026-05-13,2026-05-17,4,Suite,499.53,1998.12,4.0,Digital Wallet
+BK-10318,Ocean Breeze Inn,"Los Angeles, CA",2026-02-14,2026-02-22,8,Suite,387.02,3096.16,,PayPal
+BK-10319,The Regency Suite,"Chicago, IL",2026-05-04,2026-05-08,4,Deluxe,178.62,714.48,3.0,Debit Card
+BK-10320,Ocean Breeze Inn,"Los Angeles, CA",2026-07-17,2026-07-22,5,Deluxe,219.33,1096.65,4.0,PayPal
+BK-10321,Alpine Lodge & Spa,"Denver, CO",2026-03-31,2026-04-09,9,Suite,322.66,2903.94,5.0,Digital Wallet
+BK-10322,Alpine Lodge & Spa,"Denver, CO",2026-03-30,2026-04-12,13,Deluxe,179.75,2336.75,3.0,Credit Card
+BK-10323,Ocean Breeze Inn,"Los Angeles, CA",2026-04-24,2026-05-05,11,Suite,437.09,4807.99,2.0,Debit Card
+BK-10324,The Regency Suite,"Chicago, IL",2026-03-11,2026-03-20,9,Suite,285.18,2566.62,5.0,Debit Card
+BK-10325,Urban Nest Hotel,"New York, NY",2026-01-13,2026-01-24,11,Deluxe,214.16,2355.76,1.0,Credit Card
+BK-10326,Alpine Lodge & Spa,"Denver, CO",2026-03-26,2026-04-07,12,Penthouse,571.28,6855.36,2.0,Credit Card
+BK-10327,The Regency Suite,"Chicago, IL",2026-02-10,2026-02-17,7,Penthouse,834.74,5843.18,2.0,PayPal
+BK-10328,Ocean Breeze Inn,"Los Angeles, CA",2026-03-15,2026-03-26,11,Standard,143.56,1579.16,1.0,Debit Card
+BK-10329,The Regency Suite,"Chicago, IL",2026-07-09,2026-07-21,12,Standard,143.93,1727.16,2.0,Digital Wallet
+BK-10330,Urban Nest Hotel,"New York, NY",2026-01-10,2026-01-24,14,Penthouse,1051.78,14724.92,2.0,PayPal
+BK-10331,Grand Vista Resort,"Miami, FL",2026-01-03,2026-01-08,5,Standard,144.99,724.95,3.0,PayPal
+BK-10332,Alpine Lodge & Spa,"Denver, CO",2026-06-14,2026-06-23,9,Penthouse,1122.59,10103.31,2.0,Digital Wallet
+BK-10333,Ocean Breeze Inn,"Los Angeles, CA",2026-02-19,2026-03-04,13,Standard,103.15,1340.95,,Digital Wallet
+BK-10334,Ocean Breeze Inn,"Los Angeles, CA",2026-07-03,2026-07-06,3,Standard,131.56,394.68,3.0,Debit Card
+BK-10335,Urban Nest Hotel,"New York, NY",2026-06-06,2026-06-20,14,Penthouse,1079.07,15106.98,5.0,PayPal
+BK-10336,Grand Vista Resort,"Miami, FL",2026-04-13,2026-04-24,11,Standard,92.93,1022.23,2.0,Digital Wallet
+BK-10337,Ocean Breeze Inn,"Los Angeles, CA",2026-03-05,2026-03-06,1,Suite,346.51,346.51,4.0,PayPal
+BK-10338,Ocean Breeze Inn,"Los Angeles, CA",2026-03-19,2026-03-29,10,Standard,98.31,983.1,3.0,Debit Card
+BK-10339,Grand Vista Resort,"Miami, FL",2026-06-20,2026-06-22,2,Penthouse,715.46,1430.92,4.0,PayPal
+BK-10340,Grand Vista Resort,"Miami, FL",2026-06-13,2026-06-18,5,Suite,404.04,2020.2,2.0,Debit Card
+BK-10341,Alpine Lodge & Spa,"Denver, CO",2026-02-09,2026-02-17,8,Suite,354.55,2836.4,5.0,Digital Wallet
+BK-10342,The Regency Suite,"Chicago, IL",2026-06-20,2026-07-04,14,Deluxe,226.42,3169.88,,Credit Card
+BK-10343,The Regency Suite,"Chicago, IL",2026-04-25,2026-05-04,9,Suite,270.45,2434.05,5.0,Credit Card
+BK-10344,Grand Vista Resort,"Miami, FL",2026-05-21,2026-05-30,9,Deluxe,207.7,1869.3,2.0,Debit Card
+BK-10345,Ocean Breeze Inn,"Los Angeles, CA",2026-05-14,2026-05-22,8,Standard,127.62,1020.96,,Digital Wallet
+BK-10346,Grand Vista Resort,"Miami, FL",2026-05-11,2026-05-19,8,Standard,111.74,893.92,5.0,Digital Wallet
+BK-10347,Alpine Lodge & Spa,"Denver, CO",2026-05-25,2026-05-26,1,Penthouse,971.26,971.26,3.0,Credit Card
+BK-10348,Alpine Lodge & Spa,"Denver, CO",2026-03-07,2026-03-21,14,Standard,132.21,1850.94,5.0,Credit Card
+BK-10349,Grand Vista Resort,"Miami, FL",2026-04-19,2026-04-25,6,Standard,117.88,707.28,1.0,Credit Card
+BK-10350,Alpine Lodge & Spa,"Denver, CO",2026-01-09,2026-01-14,5,Penthouse,626.81,3134.05,2.0,Digital Wallet
+BK-10351,Ocean Breeze Inn,"Los Angeles, CA",2026-04-08,2026-04-16,8,Penthouse,763.58,6108.64,,Debit Card
+BK-10352,Ocean Breeze Inn,"Los Angeles, CA",2026-01-31,2026-02-03,3,Penthouse,870.66,2611.98,,Debit Card
+BK-10353,Grand Vista Resort,"Miami, FL",2026-07-13,2026-07-14,1,Suite,366.29,366.29,,Digital Wallet
+BK-10354,The Regency Suite,"Chicago, IL",2026-04-08,2026-04-22,14,Deluxe,175.5,2457.0,3.0,Debit Card
+BK-10355,Ocean Breeze Inn,"Los Angeles, CA",2026-02-18,2026-03-02,12,Standard,82.26,987.12,,Digital Wallet
+BK-10356,The Regency Suite,"Chicago, IL",2026-07-16,2026-07-17,1,Deluxe,171.4,171.4,1.0,Credit Card
+BK-10357,Alpine Lodge & Spa,"Denver, CO",2026-06-03,2026-06-14,11,Standard,97.13,1068.43,1.0,Digital Wallet
+BK-10358,Alpine Lodge & Spa,"Denver, CO",2026-03-01,2026-03-10,9,Deluxe,225.68,2031.12,1.0,Debit Card
+BK-10359,The Regency Suite,"Chicago, IL",2026-03-16,2026-03-20,4,Suite,394.79,1579.16,,PayPal
+BK-10360,Urban Nest Hotel,"New York, NY",2026-03-19,2026-03-22,3,Deluxe,191.94,575.82,3.0,Credit Card
+BK-10361,The Regency Suite,"Chicago, IL",2026-06-01,2026-06-13,12,Deluxe,212.97,2555.64,4.0,Digital Wallet
+BK-10362,Grand Vista Resort,"Miami, FL",2026-03-30,2026-04-10,11,Penthouse,1050.28,11553.08,3.0,Digital Wallet
+BK-10363,Alpine Lodge & Spa,"Denver, CO",2026-02-08,2026-02-13,5,Penthouse,629.53,3147.65,5.0,Digital Wallet
+BK-10364,Urban Nest Hotel,"New York, NY",2026-02-27,2026-03-04,5,Deluxe,230.77,1153.85,1.0,Digital Wallet
+BK-10365,Alpine Lodge & Spa,"Denver, CO",2026-05-23,2026-06-01,9,Deluxe,189.45,1705.05,3.0,Debit Card
+BK-10366,Ocean Breeze Inn,"Los Angeles, CA",2026-06-15,2026-06-17,2,Penthouse,1093.15,2186.3,1.0,Debit Card
+BK-10367,Grand Vista Resort,"Miami, FL",2026-03-10,2026-03-17,7,Standard,141.15,988.05,2.0,Debit Card
+BK-10368,Alpine Lodge & Spa,"Denver, CO",2026-02-23,2026-03-09,14,Suite,326.49,4570.86,1.0,Debit Card
+BK-10369,Urban Nest Hotel,"New York, NY",2026-07-09,2026-07-11,2,Penthouse,1140.19,2280.38,,Debit Card
+BK-10370,Alpine Lodge & Spa,"Denver, CO",2026-03-03,2026-03-12,9,Suite,444.1,3996.9,4.0,Digital Wallet
+BK-10371,The Regency Suite,"Chicago, IL",2026-06-16,2026-06-22,6,Suite,316.13,1896.78,5.0,Digital Wallet
+BK-10372,Alpine Lodge & Spa,"Denver, CO",2026-01-26,2026-02-08,13,Penthouse,1033.38,13433.94,3.0,Debit Card
+BK-10373,Ocean Breeze Inn,"Los Angeles, CA",2026-03-22,2026-03-29,7,Standard,119.38,835.66,2.0,Debit Card
+BK-10374,Grand Vista Resort,"Miami, FL",2026-03-08,2026-03-17,9,Penthouse,707.34,6366.06,2.0,PayPal
+BK-10375,Urban Nest Hotel,"New York, NY",2026-04-08,2026-04-18,10,Deluxe,200.43,2004.3,,PayPal
+BK-10376,Ocean Breeze Inn,"Los Angeles, CA",2026-07-15,2026-07-29,14,Penthouse,1176.59,16472.26,,Digital Wallet
+BK-10377,Alpine Lodge & Spa,"Denver, CO",2026-02-13,2026-02-25,12,Suite,293.15,3517.8,,Digital Wallet
+BK-10378,Urban Nest Hotel,"New York, NY",2026-05-19,2026-05-30,11,Standard,116.68,1283.48,1.0,Credit Card
+BK-10379,Grand Vista Resort,"Miami, FL",2026-04-16,2026-04-19,3,Deluxe,157.73,473.19,2.0,Credit Card
+BK-10380,Urban Nest Hotel,"New York, NY",2026-05-10,2026-05-18,8,Suite,266.05,2128.4,,Digital Wallet
+BK-10381,Alpine Lodge & Spa,"Denver, CO",2026-01-05,2026-01-06,1,Penthouse,509.28,509.28,5.0,PayPal
+BK-10382,The Regency Suite,"Chicago, IL",2026-03-15,2026-03-16,1,Penthouse,1064.51,1064.51,2.0,Credit Card
+BK-10383,Grand Vista Resort,"Miami, FL",2026-05-15,2026-05-18,3,Deluxe,170.0,510.0,5.0,PayPal
+BK-10384,Ocean Breeze Inn,"Los Angeles, CA",2026-03-10,2026-03-23,13,Penthouse,556.23,7230.99,4.0,Digital Wallet
+BK-10385,The Regency Suite,"Chicago, IL",2026-03-04,2026-03-16,12,Deluxe,180.7,2168.4,1.0,Credit Card
+BK-10386,Grand Vista Resort,"Miami, FL",2026-04-14,2026-04-21,7,Penthouse,887.34,6211.38,1.0,Credit Card
+BK-10387,Urban Nest Hotel,"New York, NY",2026-01-22,2026-01-30,8,Penthouse,951.79,7614.32,3.0,Credit Card
+BK-10388,The Regency Suite,"Chicago, IL",2026-01-11,2026-01-15,4,Deluxe,240.23,960.92,,Digital Wallet
+BK-10389,Ocean Breeze Inn,"Los Angeles, CA",2026-01-12,2026-01-14,2,Suite,474.93,949.86,5.0,Credit Card
+BK-10390,Urban Nest Hotel,"New York, NY",2026-03-22,2026-03-23,1,Deluxe,209.12,209.12,,Digital Wallet
+BK-10391,Grand Vista Resort,"Miami, FL",2026-03-18,2026-03-21,3,Deluxe,207.1,621.3,4.0,PayPal
+BK-10392,Alpine Lodge & Spa,"Denver, CO",2026-07-13,2026-07-25,12,Deluxe,229.26,2751.12,,Credit Card
+BK-10393,The Regency Suite,"Chicago, IL",2026-07-10,2026-07-16,6,Standard,86.84,521.04,2.0,Credit Card
+BK-10394,Ocean Breeze Inn,"Los Angeles, CA",2026-06-04,2026-06-17,13,Penthouse,1178.28,15317.64,3.0,Credit Card
+BK-10395,Ocean Breeze Inn,"Los Angeles, CA",2026-07-20,2026-07-28,8,Penthouse,660.47,5283.76,5.0,Digital Wallet
+BK-10396,Alpine Lodge & Spa,"Denver, CO",2026-02-17,2026-02-28,11,Penthouse,560.9,6169.9,5.0,PayPal
+BK-10397,Urban Nest Hotel,"New York, NY",2026-07-02,2026-07-04,2,Standard,98.76,197.52,4.0,Debit Card
+BK-10398,Alpine Lodge & Spa,"Denver, CO",2026-03-23,2026-03-29,6,Standard,86.41,518.46,3.0,Digital Wallet
+BK-10399,Ocean Breeze Inn,"Los Angeles, CA",2026-07-14,2026-07-19,5,Standard,89.28,446.4,2.0,Digital Wallet
+BK-10400,Alpine Lodge & Spa,"Denver, CO",2026-05-23,2026-06-01,9,Penthouse,573.2,5158.8,1.0,PayPal
+BK-10401,The Regency Suite,"Chicago, IL",2026-01-24,2026-02-03,10,Suite,466.07,4660.7,1.0,PayPal
+BK-10402,Alpine Lodge & Spa,"Denver, CO",2026-04-10,2026-04-23,13,Standard,130.74,1699.62,5.0,Debit Card
+BK-10403,The Regency Suite,"Chicago, IL",2026-05-14,2026-05-17,3,Penthouse,619.48,1858.44,3.0,PayPal
+BK-10404,Ocean Breeze Inn,"Los Angeles, CA",2026-05-07,2026-05-10,3,Standard,91.7,275.1,3.0,Digital Wallet
+BK-10405,Ocean Breeze Inn,"Los Angeles, CA",2026-05-04,2026-05-17,13,Standard,105.28,1368.64,2.0,Digital Wallet
+BK-10406,The Regency Suite,"Chicago, IL",2026-06-07,2026-06-11,4,Penthouse,575.77,2303.08,3.0,Credit Card
+BK-10407,Alpine Lodge & Spa,"Denver, CO",2026-03-27,2026-04-10,14,Penthouse,1063.05,14882.7,3.0,Digital Wallet
+BK-10408,Ocean Breeze Inn,"Los Angeles, CA",2026-04-21,2026-05-05,14,Deluxe,180.74,2530.36,5.0,Debit Card
+BK-10409,Alpine Lodge & Spa,"Denver, CO",2026-03-22,2026-03-25,3,Penthouse,1178.14,3534.42,3.0,Digital Wallet
+BK-10410,The Regency Suite,"Chicago, IL",2026-07-20,2026-07-24,4,Suite,344.64,1378.56,4.0,PayPal
+BK-10411,Grand Vista Resort,"Miami, FL",2026-05-25,2026-05-29,4,Deluxe,218.49,873.96,5.0,Credit Card
+BK-10412,Alpine Lodge & Spa,"Denver, CO",2026-07-01,2026-07-05,4,Penthouse,1058.58,4234.32,,Credit Card
+BK-10413,Alpine Lodge & Spa,"Denver, CO",2026-06-22,2026-06-30,8,Deluxe,213.7,1709.6,2.0,PayPal
+BK-10414,Urban Nest Hotel,"New York, NY",2026-07-03,2026-07-10,7,Penthouse,552.7,3868.9,5.0,Digital Wallet
+BK-10415,The Regency Suite,"Chicago, IL",2026-04-13,2026-04-22,9,Penthouse,881.01,7929.09,3.0,Credit Card
+BK-10416,Grand Vista Resort,"Miami, FL",2026-07-16,2026-07-20,4,Suite,292.42,1169.68,5.0,Credit Card
+BK-10417,The Regency Suite,"Chicago, IL",2026-06-15,2026-06-26,11,Penthouse,1176.8,12944.8,3.0,Digital Wallet
+BK-10418,Grand Vista Resort,"Miami, FL",2026-01-03,2026-01-05,2,Suite,306.28,612.56,,Debit Card
+BK-10419,Alpine Lodge & Spa,"Denver, CO",2026-04-06,2026-04-13,7,Penthouse,1040.87,7286.09,5.0,Debit Card
+BK-10420,Ocean Breeze Inn,"Los Angeles, CA",2026-01-07,2026-01-15,8,Standard,100.68,805.44,1.0,Credit Card
+BK-10421,Urban Nest Hotel,"New York, NY",2026-03-31,2026-04-05,5,Suite,364.38,1821.9,2.0,Digital Wallet
+BK-10422,Ocean Breeze Inn,"Los Angeles, CA",2026-05-02,2026-05-04,2,Penthouse,1005.67,2011.34,4.0,PayPal
+BK-10423,Grand Vista Resort,"Miami, FL",2026-03-18,2026-03-19,1,Standard,81.58,81.58,3.0,Credit Card
+BK-10424,Urban Nest Hotel,"New York, NY",2026-07-09,2026-07-13,4,Deluxe,205.64,822.56,3.0,Digital Wallet
+BK-10425,Alpine Lodge & Spa,"Denver, CO",2026-03-01,2026-03-14,13,Penthouse,941.2,12235.6,2.0,Digital Wallet
+BK-10426,Alpine Lodge & Spa,"Denver, CO",2026-01-08,2026-01-20,12,Deluxe,195.51,2346.12,4.0,Digital Wallet
+BK-10427,Grand Vista Resort,"Miami, FL",2026-06-30,2026-07-04,4,Deluxe,178.56,714.24,,Credit Card
+BK-10428,The Regency Suite,"Chicago, IL",2026-01-27,2026-02-09,13,Deluxe,187.21,2433.73,2.0,Digital Wallet
+BK-10429,Grand Vista Resort,"Miami, FL",2026-03-09,2026-03-20,11,Penthouse,869.87,9568.57,,PayPal
+BK-10430,The Regency Suite,"Chicago, IL",2026-04-10,2026-04-20,10,Penthouse,911.32,9113.2,3.0,PayPal
+BK-10431,Alpine Lodge & Spa,"Denver, CO",2026-06-08,2026-06-11,3,Suite,479.75,1439.25,5.0,Credit Card
+BK-10432,Urban Nest Hotel,"New York, NY",2026-03-22,2026-03-24,2,Deluxe,181.23,362.46,2.0,PayPal
+BK-10433,Urban Nest Hotel,"New York, NY",2026-05-11,2026-05-18,7,Penthouse,917.9,6425.3,5.0,Digital Wallet
+BK-10434,Alpine Lodge & Spa,"Denver, CO",2026-02-17,2026-02-25,8,Deluxe,205.94,1647.52,4.0,PayPal
+BK-10435,Urban Nest Hotel,"New York, NY",2026-02-17,2026-02-23,6,Penthouse,933.97,5603.82,3.0,Credit Card
+BK-10436,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-08,4,Penthouse,1174.72,4698.88,5.0,Digital Wallet
+BK-10437,Alpine Lodge & Spa,"Denver, CO",2026-06-25,2026-07-03,8,Penthouse,997.39,7979.12,4.0,Digital Wallet
+BK-10438,Urban Nest Hotel,"New York, NY",2026-01-22,2026-02-01,10,Standard,135.71,1357.1,2.0,PayPal
+BK-10439,Grand Vista Resort,"Miami, FL",2026-03-12,2026-03-16,4,Suite,292.88,1171.52,4.0,Digital Wallet
+BK-10440,The Regency Suite,"Chicago, IL",2026-05-11,2026-05-13,2,Standard,98.75,197.5,5.0,PayPal
+BK-10441,The Regency Suite,"Chicago, IL",2026-07-13,2026-07-14,1,Penthouse,882.9,882.9,4.0,Credit Card
+BK-10442,Urban Nest Hotel,"New York, NY",2026-03-18,2026-04-01,14,Standard,111.48,1560.72,3.0,Credit Card
+BK-10443,Alpine Lodge & Spa,"Denver, CO",2026-01-31,2026-02-13,13,Deluxe,171.78,2233.14,,PayPal
+BK-10444,The Regency Suite,"Chicago, IL",2026-06-11,2026-06-18,7,Deluxe,212.0,1484.0,2.0,Debit Card
+BK-10445,Grand Vista Resort,"Miami, FL",2026-05-26,2026-06-01,6,Suite,399.62,2397.72,2.0,PayPal
+BK-10446,Ocean Breeze Inn,"Los Angeles, CA",2026-03-16,2026-03-26,10,Suite,488.15,4881.5,5.0,Credit Card
+BK-10447,Urban Nest Hotel,"New York, NY",2026-07-12,2026-07-25,13,Penthouse,1143.22,14861.86,3.0,Debit Card
+BK-10448,Urban Nest Hotel,"New York, NY",2026-03-05,2026-03-08,3,Suite,457.29,1371.87,,Digital Wallet
+BK-10449,Alpine Lodge & Spa,"Denver, CO",2026-02-06,2026-02-16,10,Suite,407.33,4073.3,4.0,Digital Wallet
+BK-10450,Grand Vista Resort,"Miami, FL",2026-06-12,2026-06-25,13,Standard,108.2,1406.6,,PayPal
+BK-10451,Ocean Breeze Inn,"Los Angeles, CA",2026-04-27,2026-05-05,8,Suite,395.91,3167.28,,Credit Card
+BK-10452,Alpine Lodge & Spa,"Denver, CO",2026-06-12,2026-06-23,11,Suite,462.68,5089.48,5.0,Digital Wallet
+BK-10453,Urban Nest Hotel,"New York, NY",2026-04-20,2026-05-04,14,Deluxe,199.98,2799.72,3.0,PayPal
+BK-10454,Ocean Breeze Inn,"Los Angeles, CA",2026-05-21,2026-05-31,10,Deluxe,207.05,2070.5,4.0,PayPal
+BK-10455,Grand Vista Resort,"Miami, FL",2026-01-12,2026-01-14,2,Penthouse,512.38,1024.76,2.0,Digital Wallet
+BK-10456,Alpine Lodge & Spa,"Denver, CO",2026-01-01,2026-01-08,7,Deluxe,249.57,1746.99,2.0,PayPal
+BK-10457,Urban Nest Hotel,"New York, NY",2026-03-12,2026-03-14,2,Suite,313.35,626.7,3.0,Debit Card
+BK-10458,Grand Vista Resort,"Miami, FL",2026-04-12,2026-04-23,11,Suite,431.77,4749.47,2.0,Digital Wallet
+BK-10459,Grand Vista Resort,"Miami, FL",2026-06-30,2026-07-02,2,Standard,94.94,189.88,1.0,Debit Card
+BK-10460,The Regency Suite,"Chicago, IL",2026-02-27,2026-03-08,9,Penthouse,507.49,4567.41,,PayPal
+BK-10461,Grand Vista Resort,"Miami, FL",2026-04-19,2026-05-01,12,Deluxe,198.29,2379.48,2.0,Digital Wallet
+BK-10462,Grand Vista Resort,"Miami, FL",2026-07-07,2026-07-20,13,Standard,87.22,1133.86,3.0,PayPal
+BK-10463,Urban Nest Hotel,"New York, NY",2026-04-08,2026-04-21,13,Deluxe,214.52,2788.76,,Debit Card
+BK-10464,Grand Vista Resort,"Miami, FL",2026-05-16,2026-05-26,10,Standard,122.72,1227.2,2.0,Digital Wallet
+BK-10465,Ocean Breeze Inn,"Los Angeles, CA",2026-07-04,2026-07-08,4,Deluxe,242.07,968.28,5.0,Digital Wallet
+BK-10466,Urban Nest Hotel,"New York, NY",2026-01-23,2026-01-25,2,Deluxe,225.49,450.98,5.0,Digital Wallet
+BK-10467,Ocean Breeze Inn,"Los Angeles, CA",2026-04-20,2026-04-26,6,Deluxe,175.53,1053.18,,Credit Card
+BK-10468,Urban Nest Hotel,"New York, NY",2026-05-22,2026-06-01,10,Suite,444.96,4449.6,,Credit Card
+BK-10469,Ocean Breeze Inn,"Los Angeles, CA",2026-02-22,2026-03-03,9,Deluxe,225.04,2025.36,3.0,Credit Card
+BK-10470,Urban Nest Hotel,"New York, NY",2026-05-07,2026-05-14,7,Standard,96.88,678.16,,Credit Card
+BK-10471,The Regency Suite,"Chicago, IL",2026-01-04,2026-01-10,6,Suite,283.86,1703.16,5.0,Digital Wallet
+BK-10472,Ocean Breeze Inn,"Los Angeles, CA",2026-05-20,2026-05-31,11,Deluxe,226.51,2491.61,1.0,Credit Card
+BK-10473,The Regency Suite,"Chicago, IL",2026-01-18,2026-01-19,1,Suite,304.72,304.72,1.0,Digital Wallet
+BK-10474,The Regency Suite,"Chicago, IL",2026-03-15,2026-03-26,11,Penthouse,797.08,8767.88,4.0,Credit Card
+BK-10475,The Regency Suite,"Chicago, IL",2026-05-18,2026-05-28,10,Deluxe,178.47,1784.7,3.0,Credit Card
+BK-10476,The Regency Suite,"Chicago, IL",2026-02-22,2026-03-07,13,Deluxe,204.1,2653.3,4.0,Credit Card
+BK-10477,Ocean Breeze Inn,"Los Angeles, CA",2026-06-28,2026-07-05,7,Deluxe,156.73,1097.11,1.0,Digital Wallet
+BK-10478,Grand Vista Resort,"Miami, FL",2026-04-27,2026-05-07,10,Standard,101.65,1016.5,,Debit Card
+BK-10479,Grand Vista Resort,"Miami, FL",2026-01-04,2026-01-16,12,Deluxe,220.45,2645.4,2.0,Digital Wallet
+BK-10480,Ocean Breeze Inn,"Los Angeles, CA",2026-05-14,2026-05-23,9,Suite,292.57,2633.13,2.0,PayPal
+BK-10481,Grand Vista Resort,"Miami, FL",2026-07-17,2026-07-18,1,Suite,451.97,451.97,3.0,Credit Card
+BK-10482,Ocean Breeze Inn,"Los Angeles, CA",2026-07-02,2026-07-12,10,Standard,114.73,1147.3,5.0,PayPal
+BK-10483,Grand Vista Resort,"Miami, FL",2026-05-08,2026-05-22,14,Deluxe,187.4,2623.6,3.0,Credit Card
+BK-10484,The Regency Suite,"Chicago, IL",2026-06-22,2026-07-04,12,Standard,95.99,1151.88,5.0,Credit Card
+BK-10485,Grand Vista Resort,"Miami, FL",2026-01-04,2026-01-08,4,Standard,113.02,452.08,4.0,Debit Card
+BK-10486,Urban Nest Hotel,"New York, NY",2026-01-10,2026-01-19,9,Penthouse,657.94,5921.46,2.0,Digital Wallet
+BK-10487,Ocean Breeze Inn,"Los Angeles, CA",2026-03-11,2026-03-25,14,Standard,120.01,1680.14,1.0,Credit Card
+BK-10488,Urban Nest Hotel,"New York, NY",2026-02-27,2026-03-12,13,Standard,146.79,1908.27,1.0,Digital Wallet
+BK-10489,Ocean Breeze Inn,"Los Angeles, CA",2026-07-18,2026-08-01,14,Suite,332.5,4655.0,5.0,Digital Wallet
+BK-10490,Grand Vista Resort,"Miami, FL",2026-04-05,2026-04-09,4,Suite,391.39,1565.56,3.0,Debit Card
+BK-10491,Alpine Lodge & Spa,"Denver, CO",2026-04-05,2026-04-15,10,Penthouse,1198.45,11984.5,2.0,Debit Card
+BK-10492,Urban Nest Hotel,"New York, NY",2026-01-02,2026-01-09,7,Standard,96.31,674.17,3.0,Credit Card
+BK-10493,Ocean Breeze Inn,"Los Angeles, CA",2026-01-01,2026-01-14,13,Penthouse,1094.46,14227.98,,PayPal
+BK-10494,Grand Vista Resort,"Miami, FL",2026-02-22,2026-03-03,9,Deluxe,192.56,1733.04,1.0,Debit Card
+BK-10495,Ocean Breeze Inn,"Los Angeles, CA",2026-01-24,2026-01-25,1,Deluxe,239.83,239.83,5.0,Digital Wallet
+BK-10496,Ocean Breeze Inn,"Los Angeles, CA",2026-04-28,2026-05-10,12,Standard,120.65,1447.8,5.0,Debit Card
+BK-10497,Alpine Lodge & Spa,"Denver, CO",2026-01-20,2026-01-30,10,Standard,110.45,1104.5,2.0,Debit Card
+BK-10498,Ocean Breeze Inn,"Los Angeles, CA",2026-03-08,2026-03-22,14,Suite,481.58,6742.12,4.0,PayPal
+BK-10499,Ocean Breeze Inn,"Los Angeles, CA",2026-04-26,2026-05-01,5,Deluxe,158.39,791.95,2.0,Debit Card
+BK-10500,The Regency Suite,"Chicago, IL",2026-01-28,2026-01-31,3,Standard,91.51,274.53,4.0,PayPal
+BK-10501,Alpine Lodge & Spa,"Denver, CO",2026-01-31,2026-02-09,9,Suite,491.19,4420.71,2.0,Digital Wallet
+BK-10502,Ocean Breeze Inn,"Los Angeles, CA",2026-04-29,2026-05-04,5,Standard,86.33,431.65,,PayPal
+BK-10503,The Regency Suite,"Chicago, IL",2026-01-11,2026-01-15,4,Suite,287.93,1151.72,,Debit Card
+BK-10504,Ocean Breeze Inn,"Los Angeles, CA",2026-04-12,2026-04-21,9,Standard,127.4,1146.6,3.0,Debit Card
+BK-10505,Grand Vista Resort,"Miami, FL",2026-04-14,2026-04-28,14,Penthouse,889.61,12454.54,5.0,Debit Card
+BK-10506,Grand Vista Resort,"Miami, FL",2026-04-29,2026-05-01,2,Deluxe,163.02,326.04,1.0,Debit Card
+BK-10507,Urban Nest Hotel,"New York, NY",2026-02-20,2026-03-06,14,Penthouse,761.2,10656.8,,Credit Card
+BK-10508,The Regency Suite,"Chicago, IL",2026-05-31,2026-06-05,5,Standard,81.53,407.65,1.0,Debit Card
+BK-10509,Alpine Lodge & Spa,"Denver, CO",2026-02-02,2026-02-04,2,Suite,281.51,563.02,4.0,Credit Card
+BK-10510,Urban Nest Hotel,"New York, NY",2026-05-27,2026-06-03,7,Penthouse,847.79,5934.53,4.0,Digital Wallet
+BK-10511,Urban Nest Hotel,"New York, NY",2026-04-01,2026-04-05,4,Deluxe,178.22,712.88,4.0,Debit Card
+BK-10512,Grand Vista Resort,"Miami, FL",2026-06-07,2026-06-17,10,Deluxe,215.08,2150.8,4.0,Digital Wallet
+BK-10513,The Regency Suite,"Chicago, IL",2026-05-03,2026-05-04,1,Standard,99.58,99.58,2.0,Digital Wallet
+BK-10514,Urban Nest Hotel,"New York, NY",2026-06-14,2026-06-27,13,Deluxe,213.44,2774.72,5.0,Credit Card
+BK-10515,Alpine Lodge & Spa,"Denver, CO",2026-07-20,2026-08-01,12,Suite,370.44,4445.28,4.0,PayPal
+BK-10516,The Regency Suite,"Chicago, IL",2026-05-09,2026-05-15,6,Penthouse,690.03,4140.18,1.0,PayPal
+BK-10517,The Regency Suite,"Chicago, IL",2026-02-26,2026-02-27,1,Suite,265.59,265.59,4.0,PayPal
+BK-10518,The Regency Suite,"Chicago, IL",2026-03-01,2026-03-04,3,Standard,97.35,292.05,2.0,PayPal
+BK-10519,The Regency Suite,"Chicago, IL",2026-07-08,2026-07-09,1,Deluxe,207.99,207.99,4.0,PayPal
+BK-10520,Urban Nest Hotel,"New York, NY",2026-02-15,2026-02-19,4,Suite,451.75,1807.0,,PayPal
+BK-10521,The Regency Suite,"Chicago, IL",2026-01-08,2026-01-20,12,Suite,486.94,5843.28,5.0,Debit Card
+BK-10522,The Regency Suite,"Chicago, IL",2026-02-18,2026-03-04,14,Penthouse,879.95,12319.3,2.0,Digital Wallet
+BK-10523,Grand Vista Resort,"Miami, FL",2026-01-24,2026-01-25,1,Deluxe,210.56,210.56,1.0,Digital Wallet
+BK-10524,Grand Vista Resort,"Miami, FL",2026-03-26,2026-04-05,10,Deluxe,230.84,2308.4,3.0,Debit Card
+BK-10525,Ocean Breeze Inn,"Los Angeles, CA",2026-01-16,2026-01-17,1,Deluxe,209.07,209.07,2.0,Credit Card
+BK-10526,The Regency Suite,"Chicago, IL",2026-04-04,2026-04-06,2,Suite,426.43,852.86,,Digital Wallet
+BK-10527,The Regency Suite,"Chicago, IL",2026-01-26,2026-02-01,6,Suite,331.33,1987.98,2.0,Digital Wallet
+BK-10528,Alpine Lodge & Spa,"Denver, CO",2026-06-16,2026-06-22,6,Deluxe,221.01,1326.06,5.0,PayPal
+BK-10529,Urban Nest Hotel,"New York, NY",2026-06-20,2026-06-30,10,Deluxe,188.46,1884.6,,PayPal
+BK-10530,Urban Nest Hotel,"New York, NY",2026-02-15,2026-02-27,12,Standard,146.42,1757.04,5.0,Digital Wallet
+BK-10531,The Regency Suite,"Chicago, IL",2026-01-09,2026-01-12,3,Suite,480.34,1441.02,5.0,Debit Card
+BK-10532,The Regency Suite,"Chicago, IL",2026-01-27,2026-02-04,8,Deluxe,183.79,1470.32,1.0,Debit Card
+BK-10533,Ocean Breeze Inn,"Los Angeles, CA",2026-03-23,2026-03-26,3,Standard,137.52,412.56,,PayPal
+BK-10534,Alpine Lodge & Spa,"Denver, CO",2026-01-03,2026-01-08,5,Deluxe,175.7,878.5,1.0,PayPal
+BK-10535,Ocean Breeze Inn,"Los Angeles, CA",2026-01-28,2026-02-09,12,Standard,83.37,1000.44,4.0,Digital Wallet
+BK-10536,Urban Nest Hotel,"New York, NY",2026-04-16,2026-04-24,8,Penthouse,746.51,5972.08,4.0,Credit Card
+BK-10537,Alpine Lodge & Spa,"Denver, CO",2026-05-28,2026-06-08,11,Deluxe,167.1,1838.1,1.0,Credit Card
+BK-10538,Ocean Breeze Inn,"Los Angeles, CA",2026-01-06,2026-01-12,6,Suite,487.96,2927.76,1.0,PayPal
+BK-10539,Urban Nest Hotel,"New York, NY",2026-04-07,2026-04-10,3,Standard,118.29,354.87,1.0,PayPal
+BK-10540,The Regency Suite,"Chicago, IL",2026-06-07,2026-06-15,8,Standard,110.19,881.52,,Debit Card
+BK-10541,The Regency Suite,"Chicago, IL",2026-04-22,2026-04-25,3,Standard,87.09,261.27,2.0,Debit Card
+BK-10542,Alpine Lodge & Spa,"Denver, CO",2026-06-28,2026-07-07,9,Suite,415.49,3739.41,3.0,Debit Card
+BK-10543,Grand Vista Resort,"Miami, FL",2026-01-13,2026-01-20,7,Penthouse,608.36,4258.52,3.0,Credit Card
+BK-10544,Alpine Lodge & Spa,"Denver, CO",2026-01-23,2026-01-28,5,Penthouse,640.57,3202.85,1.0,Debit Card
+BK-10545,Urban Nest Hotel,"New York, NY",2026-06-13,2026-06-18,5,Standard,113.15,565.75,1.0,PayPal
+BK-10546,Alpine Lodge & Spa,"Denver, CO",2026-05-01,2026-05-09,8,Suite,273.69,2189.52,5.0,Digital Wallet
+BK-10547,Urban Nest Hotel,"New York, NY",2026-04-05,2026-04-12,7,Suite,297.46,2082.22,1.0,PayPal
+BK-10548,Alpine Lodge & Spa,"Denver, CO",2026-04-30,2026-05-05,5,Deluxe,233.87,1169.35,5.0,Credit Card
+BK-10549,Urban Nest Hotel,"New York, NY",2026-07-12,2026-07-24,12,Standard,86.0,1032.0,3.0,Digital Wallet
+BK-10550,The Regency Suite,"Chicago, IL",2026-02-28,2026-03-09,9,Standard,138.86,1249.74,5.0,Digital Wallet
+BK-10551,The Regency Suite,"Chicago, IL",2026-06-25,2026-07-09,14,Penthouse,901.33,12618.62,2.0,Digital Wallet
+BK-10552,Ocean Breeze Inn,"Los Angeles, CA",2026-01-21,2026-01-28,7,Standard,115.15,806.05,5.0,Debit Card
+BK-10553,Grand Vista Resort,"Miami, FL",2026-07-13,2026-07-21,8,Deluxe,244.96,1959.68,2.0,Debit Card
+BK-10554,Urban Nest Hotel,"New York, NY",2026-02-02,2026-02-03,1,Penthouse,555.78,555.78,,Digital Wallet
+BK-10555,Urban Nest Hotel,"New York, NY",2026-06-10,2026-06-13,3,Suite,330.62,991.86,,Credit Card
+BK-10556,Grand Vista Resort,"Miami, FL",2026-04-10,2026-04-19,9,Penthouse,886.89,7982.01,3.0,Digital Wallet
+BK-10557,Grand Vista Resort,"Miami, FL",2026-06-29,2026-07-09,10,Penthouse,579.65,5796.5,2.0,Debit Card
+BK-10558,The Regency Suite,"Chicago, IL",2026-05-31,2026-06-10,10,Standard,144.74,1447.4,5.0,Credit Card
+BK-10559,Ocean Breeze Inn,"Los Angeles, CA",2026-05-18,2026-05-24,6,Penthouse,685.63,4113.78,,Digital Wallet
+BK-10560,The Regency Suite,"Chicago, IL",2026-06-05,2026-06-13,8,Standard,92.05,736.4,4.0,Debit Card
+BK-10561,The Regency Suite,"Chicago, IL",2026-06-05,2026-06-16,11,Penthouse,528.11,5809.21,3.0,Debit Card
+BK-10562,Grand Vista Resort,"Miami, FL",2026-07-10,2026-07-18,8,Suite,474.36,3794.88,1.0,PayPal
+BK-10563,Ocean Breeze Inn,"Los Angeles, CA",2026-03-21,2026-03-26,5,Penthouse,1100.91,5504.55,,Credit Card
+BK-10564,Urban Nest Hotel,"New York, NY",2026-02-04,2026-02-09,5,Penthouse,1042.05,5210.25,3.0,PayPal
+BK-10565,Alpine Lodge & Spa,"Denver, CO",2026-06-04,2026-06-15,11,Standard,93.16,1024.76,2.0,Digital Wallet
+BK-10566,Alpine Lodge & Spa,"Denver, CO",2026-07-14,2026-07-23,9,Suite,455.43,4098.87,5.0,Debit Card
+BK-10567,Grand Vista Resort,"Miami, FL",2026-03-21,2026-04-02,12,Penthouse,595.82,7149.84,5.0,Credit Card
+BK-10568,Urban Nest Hotel,"New York, NY",2026-02-19,2026-03-05,14,Deluxe,233.86,3274.04,2.0,Credit Card
+BK-10569,Alpine Lodge & Spa,"Denver, CO",2026-01-13,2026-01-19,6,Deluxe,178.12,1068.72,4.0,Digital Wallet
+BK-10570,Grand Vista Resort,"Miami, FL",2026-06-24,2026-06-25,1,Deluxe,187.87,187.87,5.0,Digital Wallet
+BK-10571,Urban Nest Hotel,"New York, NY",2026-05-02,2026-05-12,10,Suite,336.72,3367.2,3.0,Credit Card
+BK-10572,Ocean Breeze Inn,"Los Angeles, CA",2026-01-08,2026-01-15,7,Standard,91.4,639.8,5.0,Debit Card
+BK-10573,Urban Nest Hotel,"New York, NY",2026-06-15,2026-06-19,4,Deluxe,177.64,710.56,4.0,Credit Card
+BK-10574,Grand Vista Resort,"Miami, FL",2026-05-02,2026-05-05,3,Deluxe,210.51,631.53,1.0,Debit Card
+BK-10575,Ocean Breeze Inn,"Los Angeles, CA",2026-06-05,2026-06-18,13,Suite,428.47,5570.11,,PayPal
+BK-10576,Alpine Lodge & Spa,"Denver, CO",2026-04-07,2026-04-21,14,Suite,365.29,5114.06,2.0,Digital Wallet
+BK-10577,Ocean Breeze Inn,"Los Angeles, CA",2026-06-23,2026-07-02,9,Penthouse,909.56,8186.04,1.0,PayPal
+BK-10578,The Regency Suite,"Chicago, IL",2026-06-15,2026-06-25,10,Suite,325.32,3253.2,1.0,Digital Wallet
+BK-10579,Grand Vista Resort,"Miami, FL",2026-03-28,2026-04-02,5,Suite,465.51,2327.55,3.0,PayPal
+BK-10580,Urban Nest Hotel,"New York, NY",2026-02-08,2026-02-17,9,Deluxe,240.07,2160.63,5.0,Digital Wallet
+BK-10581,Ocean Breeze Inn,"Los Angeles, CA",2026-06-24,2026-06-27,3,Standard,125.88,377.64,3.0,PayPal
+BK-10582,Alpine Lodge & Spa,"Denver, CO",2026-04-14,2026-04-21,7,Standard,120.81,845.67,5.0,Debit Card
+BK-10583,Ocean Breeze Inn,"Los Angeles, CA",2026-07-05,2026-07-17,12,Deluxe,218.95,2627.4,,Digital Wallet
+BK-10584,Ocean Breeze Inn,"Los Angeles, CA",2026-05-10,2026-05-15,5,Deluxe,234.22,1171.1,5.0,Debit Card
+BK-10585,Ocean Breeze Inn,"Los Angeles, CA",2026-01-25,2026-02-02,8,Deluxe,224.35,1794.8,,Debit Card
+BK-10586,Ocean Breeze Inn,"Los Angeles, CA",2026-06-17,2026-06-19,2,Deluxe,186.17,372.34,,PayPal
+BK-10587,Alpine Lodge & Spa,"Denver, CO",2026-03-26,2026-04-01,6,Suite,396.81,2380.86,4.0,Credit Card
+BK-10588,Alpine Lodge & Spa,"Denver, CO",2026-01-14,2026-01-28,14,Standard,113.06,1582.84,2.0,Credit Card
+BK-10589,Alpine Lodge & Spa,"Denver, CO",2026-05-16,2026-05-21,5,Penthouse,538.79,2693.95,2.0,Debit Card
+BK-10590,Urban Nest Hotel,"New York, NY",2026-03-29,2026-04-05,7,Penthouse,601.11,4207.77,,Debit Card
+BK-10591,Grand Vista Resort,"Miami, FL",2026-05-05,2026-05-11,6,Deluxe,182.03,1092.18,1.0,Credit Card
+BK-10592,Alpine Lodge & Spa,"Denver, CO",2026-03-12,2026-03-16,4,Deluxe,208.05,832.2,2.0,Digital Wallet
+BK-10593,Grand Vista Resort,"Miami, FL",2026-02-03,2026-02-13,10,Penthouse,943.81,9438.1,4.0,Digital Wallet
+BK-10594,Alpine Lodge & Spa,"Denver, CO",2026-04-09,2026-04-10,1,Standard,117.36,117.36,,PayPal
+BK-10595,Grand Vista Resort,"Miami, FL",2026-03-24,2026-04-06,13,Deluxe,152.77,1986.01,1.0,Debit Card
+BK-10596,Urban Nest Hotel,"New York, NY",2026-06-27,2026-07-03,6,Suite,283.1,1698.6,4.0,PayPal
+BK-10597,Urban Nest Hotel,"New York, NY",2026-01-17,2026-01-31,14,Standard,100.87,1412.18,3.0,Digital Wallet
+BK-10598,The Regency Suite,"Chicago, IL",2026-06-02,2026-06-11,9,Suite,358.98,3230.82,,Debit Card
+BK-10599,Ocean Breeze Inn,"Los Angeles, CA",2026-05-06,2026-05-12,6,Deluxe,167.32,1003.92,4.0,Credit Card
+BK-10600,Urban Nest Hotel,"New York, NY",2026-02-27,2026-03-11,12,Deluxe,171.91,2062.92,1.0,Debit Card
+BK-10601,Grand Vista Resort,"Miami, FL",2026-04-04,2026-04-16,12,Standard,106.26,1275.12,,PayPal
+BK-10602,The Regency Suite,"Chicago, IL",2026-06-09,2026-06-10,1,Standard,126.34,126.34,,Credit Card
+BK-10603,Grand Vista Resort,"Miami, FL",2026-06-26,2026-06-28,2,Penthouse,811.58,1623.16,1.0,PayPal
+BK-10604,Alpine Lodge & Spa,"Denver, CO",2026-06-29,2026-07-02,3,Deluxe,219.82,659.46,,Credit Card
+BK-10605,Ocean Breeze Inn,"Los Angeles, CA",2026-04-18,2026-04-29,11,Standard,126.37,1390.07,3.0,Debit Card
+BK-10606,Alpine Lodge & Spa,"Denver, CO",2026-01-27,2026-02-05,9,Standard,99.79,898.11,1.0,Digital Wallet
+BK-10607,Urban Nest Hotel,"New York, NY",2026-06-05,2026-06-09,4,Suite,458.04,1832.16,2.0,PayPal
+BK-10608,Alpine Lodge & Spa,"Denver, CO",2026-03-17,2026-03-20,3,Standard,118.37,355.11,2.0,Digital Wallet
+BK-10609,Ocean Breeze Inn,"Los Angeles, CA",2026-03-02,2026-03-03,1,Standard,127.01,127.01,1.0,Digital Wallet
+BK-10610,Urban Nest Hotel,"New York, NY",2026-01-24,2026-02-06,13,Standard,130.65,1698.45,1.0,PayPal
+BK-10611,Urban Nest Hotel,"New York, NY",2026-04-27,2026-05-02,5,Suite,366.61,1833.05,1.0,Debit Card
+BK-10612,Grand Vista Resort,"Miami, FL",2026-03-16,2026-03-22,6,Suite,357.07,2142.42,1.0,Credit Card
+BK-10613,Grand Vista Resort,"Miami, FL",2026-01-03,2026-01-17,14,Deluxe,216.67,3033.38,2.0,PayPal
+BK-10614,Ocean Breeze Inn,"Los Angeles, CA",2026-04-23,2026-05-03,10,Suite,469.74,4697.4,1.0,PayPal
+BK-10615,Ocean Breeze Inn,"Los Angeles, CA",2026-02-16,2026-02-18,2,Penthouse,780.77,1561.54,4.0,PayPal
+BK-10616,Alpine Lodge & Spa,"Denver, CO",2026-06-26,2026-07-10,14,Penthouse,1060.13,14841.82,,Debit Card
+BK-10617,Grand Vista Resort,"Miami, FL",2026-02-03,2026-02-15,12,Standard,148.71,1784.52,2.0,Credit Card
+BK-10618,Alpine Lodge & Spa,"Denver, CO",2026-06-01,2026-06-09,8,Penthouse,627.7,5021.6,4.0,PayPal
+BK-10619,The Regency Suite,"Chicago, IL",2026-01-08,2026-01-22,14,Deluxe,198.82,2783.48,4.0,Credit Card
+BK-10620,Alpine Lodge & Spa,"Denver, CO",2026-04-23,2026-04-24,1,Standard,98.31,98.31,3.0,Credit Card
+BK-10621,The Regency Suite,"Chicago, IL",2026-07-16,2026-07-28,12,Deluxe,247.81,2973.72,,PayPal
+BK-10622,The Regency Suite,"Chicago, IL",2026-05-14,2026-05-26,12,Standard,110.3,1323.6,,Debit Card
+BK-10623,Alpine Lodge & Spa,"Denver, CO",2026-03-30,2026-04-10,11,Penthouse,604.91,6654.01,5.0,Credit Card
+BK-10624,Grand Vista Resort,"Miami, FL",2026-06-14,2026-06-17,3,Penthouse,1096.46,3289.38,2.0,Credit Card
+BK-10625,Alpine Lodge & Spa,"Denver, CO",2026-03-24,2026-03-28,4,Suite,492.57,1970.28,1.0,Debit Card
+BK-10626,The Regency Suite,"Chicago, IL",2026-06-14,2026-06-21,7,Penthouse,1072.16,7505.12,1.0,Digital Wallet
+BK-10627,Alpine Lodge & Spa,"Denver, CO",2026-05-27,2026-06-04,8,Standard,139.96,1119.68,4.0,PayPal
+BK-10628,Grand Vista Resort,"Miami, FL",2026-05-08,2026-05-20,12,Standard,87.19,1046.28,4.0,Credit Card
+BK-10629,The Regency Suite,"Chicago, IL",2026-05-21,2026-05-22,1,Standard,135.42,135.42,5.0,PayPal
+BK-10630,The Regency Suite,"Chicago, IL",2026-05-24,2026-05-28,4,Penthouse,1165.3,4661.2,3.0,Credit Card
+BK-10631,Urban Nest Hotel,"New York, NY",2026-04-27,2026-05-03,6,Penthouse,1001.94,6011.64,3.0,Digital Wallet
+BK-10632,Grand Vista Resort,"Miami, FL",2026-01-25,2026-02-07,13,Deluxe,151.22,1965.86,3.0,PayPal
+BK-10633,The Regency Suite,"Chicago, IL",2026-05-14,2026-05-20,6,Standard,83.2,499.2,2.0,Digital Wallet
+BK-10634,Urban Nest Hotel,"New York, NY",2026-07-03,2026-07-15,12,Penthouse,575.77,6909.24,5.0,Debit Card
+BK-10635,Urban Nest Hotel,"New York, NY",2026-01-31,2026-02-14,14,Penthouse,651.7,9123.8,2.0,PayPal
+BK-10636,Grand Vista Resort,"Miami, FL",2026-07-13,2026-07-20,7,Standard,144.86,1014.02,,Credit Card
+BK-10637,Alpine Lodge & Spa,"Denver, CO",2026-04-28,2026-05-09,11,Deluxe,246.42,2710.62,1.0,Credit Card
+BK-10638,The Regency Suite,"Chicago, IL",2026-04-21,2026-05-05,14,Penthouse,1147.14,16059.96,2.0,Debit Card
+BK-10639,Urban Nest Hotel,"New York, NY",2026-01-27,2026-02-03,7,Suite,376.52,2635.64,4.0,Digital Wallet
+BK-10640,The Regency Suite,"Chicago, IL",2026-06-27,2026-07-10,13,Deluxe,178.09,2315.17,3.0,PayPal
+BK-10641,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-07,3,Penthouse,922.16,2766.48,,PayPal
+BK-10642,The Regency Suite,"Chicago, IL",2026-03-22,2026-04-03,12,Deluxe,170.89,2050.68,5.0,PayPal
+BK-10643,Ocean Breeze Inn,"Los Angeles, CA",2026-06-22,2026-06-25,3,Deluxe,200.89,602.67,,PayPal
+BK-10644,Grand Vista Resort,"Miami, FL",2026-07-14,2026-07-20,6,Penthouse,908.38,5450.28,,Digital Wallet
+BK-10645,The Regency Suite,"Chicago, IL",2026-03-15,2026-03-29,14,Penthouse,1066.01,14924.14,5.0,Credit Card
+BK-10646,Grand Vista Resort,"Miami, FL",2026-04-08,2026-04-11,3,Standard,126.92,380.76,2.0,PayPal
+BK-10647,Urban Nest Hotel,"New York, NY",2026-03-15,2026-03-26,11,Suite,287.46,3162.06,1.0,PayPal
+BK-10648,Urban Nest Hotel,"New York, NY",2026-07-12,2026-07-21,9,Standard,105.11,945.99,4.0,Credit Card
+BK-10649,The Regency Suite,"Chicago, IL",2026-06-22,2026-07-04,12,Deluxe,224.5,2694.0,5.0,Digital Wallet
+BK-10650,Urban Nest Hotel,"New York, NY",2026-05-11,2026-05-24,13,Suite,423.54,5506.02,1.0,Digital Wallet
+BK-10651,Alpine Lodge & Spa,"Denver, CO",2026-04-17,2026-04-30,13,Suite,491.49,6389.37,1.0,Credit Card
+BK-10652,Ocean Breeze Inn,"Los Angeles, CA",2026-02-21,2026-03-03,10,Penthouse,1081.16,10811.6,,PayPal
+BK-10653,The Regency Suite,"Chicago, IL",2026-05-20,2026-06-01,12,Deluxe,227.84,2734.08,2.0,PayPal
+BK-10654,Alpine Lodge & Spa,"Denver, CO",2026-02-15,2026-02-26,11,Standard,93.09,1023.99,2.0,Credit Card
+BK-10655,Alpine Lodge & Spa,"Denver, CO",2026-01-11,2026-01-18,7,Suite,389.59,2727.13,2.0,Debit Card
+BK-10656,The Regency Suite,"Chicago, IL",2026-03-07,2026-03-08,1,Suite,367.12,367.12,2.0,Credit Card
+BK-10657,Urban Nest Hotel,"New York, NY",2026-03-24,2026-04-03,10,Standard,134.16,1341.6,,PayPal
+BK-10658,Alpine Lodge & Spa,"Denver, CO",2026-05-27,2026-06-05,9,Suite,269.15,2422.35,,PayPal
+BK-10659,The Regency Suite,"Chicago, IL",2026-02-26,2026-03-01,3,Standard,135.04,405.12,2.0,Digital Wallet
+BK-10660,The Regency Suite,"Chicago, IL",2026-05-18,2026-05-25,7,Standard,104.46,731.22,2.0,PayPal
+BK-10661,Ocean Breeze Inn,"Los Angeles, CA",2026-04-03,2026-04-08,5,Deluxe,245.08,1225.4,5.0,Digital Wallet
+BK-10662,The Regency Suite,"Chicago, IL",2026-07-12,2026-07-23,11,Standard,88.03,968.33,3.0,Digital Wallet
+BK-10663,Urban Nest Hotel,"New York, NY",2026-06-14,2026-06-24,10,Deluxe,245.93,2459.3,,PayPal
+BK-10664,Alpine Lodge & Spa,"Denver, CO",2026-01-30,2026-02-06,7,Suite,385.52,2698.64,3.0,Credit Card
+BK-10665,The Regency Suite,"Chicago, IL",2026-07-17,2026-07-23,6,Penthouse,841.28,5047.68,3.0,Debit Card
+BK-10666,Ocean Breeze Inn,"Los Angeles, CA",2026-05-12,2026-05-14,2,Standard,91.72,183.44,5.0,Credit Card
+BK-10667,Grand Vista Resort,"Miami, FL",2026-02-23,2026-03-06,11,Deluxe,236.63,2602.93,4.0,Credit Card
+BK-10668,Urban Nest Hotel,"New York, NY",2026-05-18,2026-06-01,14,Penthouse,952.95,13341.3,1.0,Debit Card
+BK-10669,Grand Vista Resort,"Miami, FL",2026-04-28,2026-05-10,12,Suite,260.43,3125.16,1.0,Credit Card
+BK-10670,Urban Nest Hotel,"New York, NY",2026-03-06,2026-03-15,9,Standard,120.25,1082.25,2.0,PayPal
+BK-10671,Alpine Lodge & Spa,"Denver, CO",2026-04-10,2026-04-18,8,Penthouse,803.68,6429.44,1.0,Digital Wallet
+BK-10672,Grand Vista Resort,"Miami, FL",2026-05-17,2026-05-18,1,Standard,132.92,132.92,5.0,Credit Card
+BK-10673,Grand Vista Resort,"Miami, FL",2026-04-02,2026-04-11,9,Standard,100.29,902.61,,PayPal
+BK-10674,The Regency Suite,"Chicago, IL",2026-01-23,2026-01-28,5,Penthouse,767.61,3838.05,,Credit Card
+BK-10675,Alpine Lodge & Spa,"Denver, CO",2026-02-10,2026-02-19,9,Deluxe,164.5,1480.5,4.0,PayPal
+BK-10676,Urban Nest Hotel,"New York, NY",2026-03-18,2026-03-29,11,Suite,489.39,5383.29,1.0,Debit Card
+BK-10677,Grand Vista Resort,"Miami, FL",2026-01-11,2026-01-12,1,Penthouse,876.47,876.47,1.0,PayPal
+BK-10678,Urban Nest Hotel,"New York, NY",2026-07-11,2026-07-23,12,Suite,303.72,3644.64,,Debit Card
+BK-10679,Urban Nest Hotel,"New York, NY",2026-02-17,2026-02-21,4,Suite,299.39,1197.56,2.0,Credit Card
+BK-10680,The Regency Suite,"Chicago, IL",2026-04-29,2026-05-10,11,Standard,100.35,1103.85,1.0,PayPal
+BK-10681,Grand Vista Resort,"Miami, FL",2026-02-20,2026-03-04,12,Penthouse,1166.13,13993.56,3.0,Debit Card
+BK-10682,Urban Nest Hotel,"New York, NY",2026-01-26,2026-01-31,5,Standard,143.01,715.05,3.0,Digital Wallet
+BK-10683,Alpine Lodge & Spa,"Denver, CO",2026-03-26,2026-04-05,10,Suite,423.67,4236.7,2.0,PayPal
+BK-10684,Ocean Breeze Inn,"Los Angeles, CA",2026-04-20,2026-04-23,3,Standard,101.93,305.79,2.0,Digital Wallet
+BK-10685,Ocean Breeze Inn,"Los Angeles, CA",2026-04-03,2026-04-06,3,Suite,469.59,1408.77,4.0,Digital Wallet
+BK-10686,Ocean Breeze Inn,"Los Angeles, CA",2026-07-18,2026-07-23,5,Penthouse,886.62,4433.1,2.0,Credit Card
+BK-10687,Ocean Breeze Inn,"Los Angeles, CA",2026-02-05,2026-02-14,9,Deluxe,177.06,1593.54,,Credit Card
+BK-10688,Grand Vista Resort,"Miami, FL",2026-01-05,2026-01-19,14,Standard,136.88,1916.32,5.0,Digital Wallet
+BK-10689,The Regency Suite,"Chicago, IL",2026-02-24,2026-02-25,1,Suite,386.32,386.32,5.0,Digital Wallet
+BK-10690,Urban Nest Hotel,"New York, NY",2026-04-04,2026-04-11,7,Deluxe,239.25,1674.75,5.0,PayPal
+BK-10691,Urban Nest Hotel,"New York, NY",2026-04-29,2026-05-08,9,Standard,107.77,969.93,5.0,Credit Card
+BK-10692,Urban Nest Hotel,"New York, NY",2026-06-07,2026-06-18,11,Deluxe,225.96,2485.56,2.0,Digital Wallet
+BK-10693,Urban Nest Hotel,"New York, NY",2026-02-15,2026-02-25,10,Deluxe,223.86,2238.6,4.0,PayPal
+BK-10694,Grand Vista Resort,"Miami, FL",2026-02-26,2026-03-11,13,Penthouse,662.99,8618.87,3.0,PayPal
+BK-10695,Urban Nest Hotel,"New York, NY",2026-01-11,2026-01-22,11,Deluxe,202.27,2224.97,3.0,Digital Wallet
+BK-10696,Alpine Lodge & Spa,"Denver, CO",2026-04-27,2026-04-28,1,Standard,148.64,148.64,3.0,Credit Card
+BK-10697,The Regency Suite,"Chicago, IL",2026-06-12,2026-06-26,14,Suite,458.88,6424.32,3.0,Debit Card
+BK-10698,Alpine Lodge & Spa,"Denver, CO",2026-06-17,2026-06-24,7,Suite,397.33,2781.31,1.0,PayPal
+BK-10699,Alpine Lodge & Spa,"Denver, CO",2026-02-27,2026-03-08,9,Penthouse,747.68,6729.12,3.0,Digital Wallet
+BK-10700,Alpine Lodge & Spa,"Denver, CO",2026-06-04,2026-06-05,1,Deluxe,194.55,194.55,2.0,Credit Card
+BK-10701,The Regency Suite,"Chicago, IL",2026-06-14,2026-06-19,5,Deluxe,165.87,829.35,2.0,PayPal
+BK-10702,The Regency Suite,"Chicago, IL",2026-07-03,2026-07-17,14,Standard,126.28,1767.92,4.0,PayPal
+BK-10703,Grand Vista Resort,"Miami, FL",2026-05-04,2026-05-15,11,Penthouse,835.84,9194.24,5.0,Debit Card
+BK-10704,Alpine Lodge & Spa,"Denver, CO",2026-01-06,2026-01-10,4,Standard,88.95,355.8,5.0,Debit Card
+BK-10705,Urban Nest Hotel,"New York, NY",2026-06-11,2026-06-20,9,Standard,142.36,1281.24,2.0,Credit Card
+BK-10706,Urban Nest Hotel,"New York, NY",2026-03-08,2026-03-11,3,Penthouse,919.95,2759.85,5.0,Credit Card
+BK-10707,Ocean Breeze Inn,"Los Angeles, CA",2026-01-22,2026-01-26,4,Penthouse,924.96,3699.84,4.0,Digital Wallet
+BK-10708,Urban Nest Hotel,"New York, NY",2026-02-26,2026-03-12,14,Penthouse,920.99,12893.86,5.0,Debit Card
+BK-10709,The Regency Suite,"Chicago, IL",2026-06-18,2026-06-27,9,Suite,292.76,2634.84,,PayPal
+BK-10710,Alpine Lodge & Spa,"Denver, CO",2026-06-02,2026-06-12,10,Standard,96.09,960.9,4.0,Debit Card
+BK-10711,Grand Vista Resort,"Miami, FL",2026-01-05,2026-01-09,4,Penthouse,1078.73,4314.92,5.0,Credit Card
+BK-10712,Urban Nest Hotel,"New York, NY",2026-05-02,2026-05-12,10,Standard,141.44,1414.4,5.0,Credit Card
+BK-10713,Grand Vista Resort,"Miami, FL",2026-05-04,2026-05-15,11,Deluxe,240.3,2643.3,5.0,Credit Card
+BK-10714,Alpine Lodge & Spa,"Denver, CO",2026-05-14,2026-05-21,7,Suite,468.83,3281.81,,Digital Wallet
+BK-10715,Urban Nest Hotel,"New York, NY",2026-05-04,2026-05-17,13,Penthouse,746.01,9698.13,,Credit Card
+BK-10716,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-09,5,Penthouse,1036.34,5181.7,1.0,PayPal
+BK-10717,The Regency Suite,"Chicago, IL",2026-05-20,2026-05-27,7,Suite,298.07,2086.49,,Credit Card
+BK-10718,The Regency Suite,"Chicago, IL",2026-05-14,2026-05-16,2,Standard,106.25,212.5,2.0,PayPal
+BK-10719,Alpine Lodge & Spa,"Denver, CO",2026-04-03,2026-04-05,2,Deluxe,193.18,386.36,5.0,PayPal
+BK-10720,Ocean Breeze Inn,"Los Angeles, CA",2026-05-18,2026-05-25,7,Suite,403.36,2823.52,,Digital Wallet
+BK-10721,Urban Nest Hotel,"New York, NY",2026-04-16,2026-04-25,9,Penthouse,625.92,5633.28,5.0,Digital Wallet
+BK-10722,Ocean Breeze Inn,"Los Angeles, CA",2026-03-20,2026-03-30,10,Suite,443.77,4437.7,4.0,Debit Card
+BK-10723,Grand Vista Resort,"Miami, FL",2026-07-11,2026-07-15,4,Penthouse,1048.39,4193.56,2.0,Credit Card
+BK-10724,Urban Nest Hotel,"New York, NY",2026-05-11,2026-05-18,7,Suite,450.41,3152.87,5.0,Credit Card
+BK-10725,Urban Nest Hotel,"New York, NY",2026-04-10,2026-04-21,11,Standard,136.31,1499.41,2.0,Digital Wallet
+BK-10726,The Regency Suite,"Chicago, IL",2026-04-22,2026-04-24,2,Standard,98.42,196.84,3.0,Credit Card
+BK-10727,The Regency Suite,"Chicago, IL",2026-01-10,2026-01-22,12,Penthouse,1151.55,13818.6,4.0,PayPal
+BK-10728,The Regency Suite,"Chicago, IL",2026-01-15,2026-01-28,13,Deluxe,214.39,2787.07,4.0,Credit Card
+BK-10729,Urban Nest Hotel,"New York, NY",2026-06-18,2026-07-01,13,Suite,299.49,3893.37,5.0,Debit Card
+BK-10730,The Regency Suite,"Chicago, IL",2026-02-13,2026-02-24,11,Standard,105.18,1156.98,,Credit Card
+BK-10731,Urban Nest Hotel,"New York, NY",2026-01-23,2026-01-28,5,Penthouse,747.84,3739.2,4.0,Digital Wallet
+BK-10732,The Regency Suite,"Chicago, IL",2026-02-21,2026-03-02,9,Standard,131.58,1184.22,1.0,Credit Card
+BK-10733,The Regency Suite,"Chicago, IL",2026-03-14,2026-03-26,12,Suite,337.52,4050.24,3.0,Debit Card
+BK-10734,The Regency Suite,"Chicago, IL",2026-02-19,2026-02-27,8,Penthouse,902.86,7222.88,3.0,Debit Card
+BK-10735,Alpine Lodge & Spa,"Denver, CO",2026-05-10,2026-05-12,2,Standard,115.22,230.44,3.0,Credit Card
+BK-10736,The Regency Suite,"Chicago, IL",2026-03-07,2026-03-16,9,Suite,423.85,3814.65,4.0,Digital Wallet
+BK-10737,Urban Nest Hotel,"New York, NY",2026-07-13,2026-07-19,6,Penthouse,977.43,5864.58,5.0,Credit Card
+BK-10738,Alpine Lodge & Spa,"Denver, CO",2026-01-30,2026-02-04,5,Standard,106.79,533.95,2.0,Debit Card
+BK-10739,Ocean Breeze Inn,"Los Angeles, CA",2026-04-16,2026-04-22,6,Standard,129.06,774.36,3.0,Debit Card
+BK-10740,Ocean Breeze Inn,"Los Angeles, CA",2026-01-24,2026-01-31,7,Suite,269.93,1889.51,2.0,Digital Wallet
+BK-10741,Ocean Breeze Inn,"Los Angeles, CA",2026-04-01,2026-04-05,4,Suite,296.51,1186.04,,Debit Card
+BK-10742,Alpine Lodge & Spa,"Denver, CO",2026-07-08,2026-07-12,4,Deluxe,223.81,895.24,3.0,Debit Card
+BK-10743,Urban Nest Hotel,"New York, NY",2026-02-21,2026-03-07,14,Deluxe,233.8,3273.2,3.0,Debit Card
+BK-10744,Grand Vista Resort,"Miami, FL",2026-01-31,2026-02-02,2,Penthouse,930.07,1860.14,5.0,Credit Card
+BK-10745,Alpine Lodge & Spa,"Denver, CO",2026-04-06,2026-04-16,10,Suite,373.59,3735.9,5.0,PayPal
+BK-10746,Alpine Lodge & Spa,"Denver, CO",2026-02-16,2026-03-01,13,Suite,350.07,4550.91,5.0,Debit Card
+BK-10747,Grand Vista Resort,"Miami, FL",2026-05-15,2026-05-28,13,Penthouse,835.35,10859.55,5.0,Credit Card
+BK-10748,The Regency Suite,"Chicago, IL",2026-03-30,2026-04-06,7,Deluxe,196.26,1373.82,1.0,Digital Wallet
+BK-10749,Ocean Breeze Inn,"Los Angeles, CA",2026-06-26,2026-06-27,1,Standard,127.19,127.19,4.0,Credit Card
+BK-10750,Ocean Breeze Inn,"Los Angeles, CA",2026-04-03,2026-04-13,10,Suite,297.6,2976.0,3.0,Debit Card
+BK-10751,Ocean Breeze Inn,"Los Angeles, CA",2026-05-01,2026-05-11,10,Suite,342.12,3421.2,4.0,Digital Wallet
+BK-10752,Urban Nest Hotel,"New York, NY",2026-04-18,2026-04-30,12,Suite,341.9,4102.8,4.0,PayPal
+BK-10753,Alpine Lodge & Spa,"Denver, CO",2026-02-16,2026-02-26,10,Deluxe,247.95,2479.5,,Debit Card
+BK-10754,Grand Vista Resort,"Miami, FL",2026-07-04,2026-07-09,5,Deluxe,205.98,1029.9,4.0,Debit Card
+BK-10755,Urban Nest Hotel,"New York, NY",2026-07-09,2026-07-12,3,Penthouse,1064.16,3192.48,2.0,Digital Wallet
+BK-10756,Alpine Lodge & Spa,"Denver, CO",2026-02-04,2026-02-18,14,Suite,446.55,6251.7,3.0,PayPal
+BK-10757,The Regency Suite,"Chicago, IL",2026-05-26,2026-05-27,1,Penthouse,570.18,570.18,2.0,Credit Card
+BK-10758,Urban Nest Hotel,"New York, NY",2026-03-07,2026-03-15,8,Standard,111.49,891.92,3.0,PayPal
+BK-10759,Ocean Breeze Inn,"Los Angeles, CA",2026-04-03,2026-04-12,9,Suite,336.69,3030.21,4.0,Credit Card
+BK-10760,Ocean Breeze Inn,"Los Angeles, CA",2026-06-23,2026-07-03,10,Deluxe,208.11,2081.1,,Debit Card
+BK-10761,Ocean Breeze Inn,"Los Angeles, CA",2026-04-01,2026-04-07,6,Penthouse,1042.55,6255.3,4.0,Credit Card
+BK-10762,Alpine Lodge & Spa,"Denver, CO",2026-06-07,2026-06-12,5,Penthouse,942.57,4712.85,2.0,Debit Card
+BK-10763,Ocean Breeze Inn,"Los Angeles, CA",2026-04-18,2026-04-29,11,Penthouse,1094.38,12038.18,1.0,Credit Card
+BK-10764,Urban Nest Hotel,"New York, NY",2026-03-29,2026-04-02,4,Suite,329.9,1319.6,3.0,PayPal
+BK-10765,The Regency Suite,"Chicago, IL",2026-06-15,2026-06-22,7,Suite,472.04,3304.28,3.0,Digital Wallet
+BK-10766,Alpine Lodge & Spa,"Denver, CO",2026-02-12,2026-02-15,3,Standard,88.75,266.25,2.0,PayPal
+BK-10767,Grand Vista Resort,"Miami, FL",2026-02-23,2026-02-26,3,Penthouse,573.0,1719.0,1.0,Digital Wallet
+BK-10768,The Regency Suite,"Chicago, IL",2026-01-14,2026-01-15,1,Penthouse,867.26,867.26,1.0,Credit Card
+BK-10769,Ocean Breeze Inn,"Los Angeles, CA",2026-06-08,2026-06-11,3,Standard,125.84,377.52,4.0,PayPal
+BK-10770,Urban Nest Hotel,"New York, NY",2026-03-05,2026-03-17,12,Suite,361.35,4336.2,2.0,Debit Card
+BK-10771,The Regency Suite,"Chicago, IL",2026-02-13,2026-02-14,1,Standard,126.45,126.45,3.0,Digital Wallet
+BK-10772,Alpine Lodge & Spa,"Denver, CO",2026-05-19,2026-05-24,5,Penthouse,595.45,2977.25,,Debit Card
+BK-10773,The Regency Suite,"Chicago, IL",2026-06-02,2026-06-10,8,Penthouse,866.9,6935.2,,PayPal
+BK-10774,Ocean Breeze Inn,"Los Angeles, CA",2026-05-04,2026-05-13,9,Deluxe,230.67,2076.03,4.0,PayPal
+BK-10775,Ocean Breeze Inn,"Los Angeles, CA",2026-04-16,2026-04-21,5,Deluxe,181.05,905.25,1.0,Debit Card
+BK-10776,Ocean Breeze Inn,"Los Angeles, CA",2026-03-15,2026-03-23,8,Standard,128.14,1025.12,4.0,Digital Wallet
+BK-10777,Ocean Breeze Inn,"Los Angeles, CA",2026-01-03,2026-01-16,13,Penthouse,1058.78,13764.14,5.0,Debit Card
+BK-10778,Grand Vista Resort,"Miami, FL",2026-05-21,2026-05-27,6,Deluxe,191.76,1150.56,5.0,Digital Wallet
+BK-10779,Alpine Lodge & Spa,"Denver, CO",2026-03-05,2026-03-08,3,Penthouse,1080.07,3240.21,2.0,PayPal
+BK-10780,Grand Vista Resort,"Miami, FL",2026-04-19,2026-04-30,11,Deluxe,202.14,2223.54,5.0,PayPal
+BK-10781,Ocean Breeze Inn,"Los Angeles, CA",2026-06-16,2026-06-28,12,Suite,353.81,4245.72,1.0,Debit Card
+BK-10782,Urban Nest Hotel,"New York, NY",2026-03-16,2026-03-18,2,Penthouse,932.79,1865.58,3.0,Digital Wallet
+BK-10783,Urban Nest Hotel,"New York, NY",2026-03-24,2026-03-25,1,Deluxe,155.91,155.91,5.0,Credit Card
+BK-10784,Urban Nest Hotel,"New York, NY",2026-01-27,2026-02-01,5,Suite,282.13,1410.65,4.0,Credit Card
+BK-10785,Urban Nest Hotel,"New York, NY",2026-01-24,2026-01-27,3,Standard,114.55,343.65,3.0,Digital Wallet
+BK-10786,Ocean Breeze Inn,"Los Angeles, CA",2026-05-08,2026-05-14,6,Penthouse,988.16,5928.96,1.0,PayPal
+BK-10787,Grand Vista Resort,"Miami, FL",2026-07-12,2026-07-15,3,Standard,98.66,295.98,4.0,Credit Card
+BK-10788,The Regency Suite,"Chicago, IL",2026-05-01,2026-05-04,3,Deluxe,239.67,719.01,3.0,Digital Wallet
+BK-10789,Grand Vista Resort,"Miami, FL",2026-02-01,2026-02-14,13,Deluxe,189.09,2458.17,4.0,Debit Card
+BK-10790,Grand Vista Resort,"Miami, FL",2026-02-20,2026-02-28,8,Standard,116.48,931.84,2.0,Digital Wallet
+BK-10791,Alpine Lodge & Spa,"Denver, CO",2026-06-24,2026-06-29,5,Suite,290.49,1452.45,,Credit Card
+BK-10792,The Regency Suite,"Chicago, IL",2026-05-14,2026-05-16,2,Suite,370.83,741.66,3.0,Debit Card
+BK-10793,Ocean Breeze Inn,"Los Angeles, CA",2026-01-14,2026-01-28,14,Deluxe,247.35,3462.9,2.0,Digital Wallet
+BK-10794,Ocean Breeze Inn,"Los Angeles, CA",2026-01-04,2026-01-07,3,Suite,396.59,1189.77,4.0,Debit Card
+BK-10795,Grand Vista Resort,"Miami, FL",2026-01-11,2026-01-21,10,Penthouse,982.2,9822.0,2.0,PayPal
+BK-10796,Grand Vista Resort,"Miami, FL",2026-03-05,2026-03-08,3,Penthouse,564.89,1694.67,5.0,PayPal
+BK-10797,Grand Vista Resort,"Miami, FL",2026-01-16,2026-01-22,6,Deluxe,220.43,1322.58,1.0,Debit Card
+BK-10798,Alpine Lodge & Spa,"Denver, CO",2026-03-01,2026-03-07,6,Suite,451.58,2709.48,4.0,Debit Card
+BK-10799,Grand Vista Resort,"Miami, FL",2026-06-26,2026-07-03,7,Suite,431.38,3019.66,3.0,Credit Card
+BK-10800,Alpine Lodge & Spa,"Denver, CO",2026-06-30,2026-07-08,8,Suite,386.14,3089.12,4.0,Debit Card
+BK-10801,The Regency Suite,"Chicago, IL",2026-02-17,2026-02-26,9,Suite,331.6,2984.4,4.0,PayPal
+BK-10802,The Regency Suite,"Chicago, IL",2026-05-22,2026-05-25,3,Standard,117.18,351.54,4.0,PayPal
+BK-10803,Ocean Breeze Inn,"Los Angeles, CA",2026-05-19,2026-05-25,6,Penthouse,501.5,3009.0,,Digital Wallet
+BK-10804,Urban Nest Hotel,"New York, NY",2026-01-05,2026-01-15,10,Suite,444.23,4442.3,2.0,PayPal
+BK-10805,Grand Vista Resort,"Miami, FL",2026-06-18,2026-06-27,9,Penthouse,633.72,5703.48,,Digital Wallet
+BK-10806,The Regency Suite,"Chicago, IL",2026-02-09,2026-02-19,10,Suite,331.33,3313.3,,PayPal
+BK-10807,Grand Vista Resort,"Miami, FL",2026-01-25,2026-02-03,9,Standard,83.06,747.54,2.0,Debit Card
+BK-10808,Grand Vista Resort,"Miami, FL",2026-02-21,2026-02-23,2,Penthouse,634.94,1269.88,1.0,Digital Wallet
+BK-10809,Alpine Lodge & Spa,"Denver, CO",2026-05-15,2026-05-25,10,Suite,263.22,2632.2,2.0,Credit Card
+BK-10810,Grand Vista Resort,"Miami, FL",2026-02-23,2026-03-06,11,Penthouse,1149.95,12649.45,1.0,Digital Wallet
+BK-10811,Grand Vista Resort,"Miami, FL",2026-04-03,2026-04-12,9,Penthouse,1075.6,9680.4,,Credit Card
+BK-10812,The Regency Suite,"Chicago, IL",2026-03-10,2026-03-19,9,Standard,131.4,1182.6,3.0,Credit Card
+BK-10813,Urban Nest Hotel,"New York, NY",2026-05-13,2026-05-15,2,Standard,130.76,261.52,5.0,Digital Wallet
+BK-10814,Urban Nest Hotel,"New York, NY",2026-02-19,2026-02-28,9,Deluxe,207.43,1866.87,2.0,Digital Wallet
+BK-10815,Grand Vista Resort,"Miami, FL",2026-07-16,2026-07-27,11,Suite,418.95,4608.45,,Digital Wallet
+BK-10816,Grand Vista Resort,"Miami, FL",2026-02-12,2026-02-25,13,Deluxe,205.45,2670.85,5.0,PayPal
+BK-10817,Urban Nest Hotel,"New York, NY",2026-05-17,2026-05-27,10,Penthouse,1153.53,11535.3,3.0,PayPal
+BK-10818,Ocean Breeze Inn,"Los Angeles, CA",2026-04-16,2026-04-29,13,Penthouse,1078.48,14020.24,3.0,Debit Card
+BK-10819,The Regency Suite,"Chicago, IL",2026-05-20,2026-05-24,4,Penthouse,1036.23,4144.92,,PayPal
+BK-10820,Ocean Breeze Inn,"Los Angeles, CA",2026-04-26,2026-05-04,8,Penthouse,501.14,4009.12,1.0,PayPal
+BK-10821,The Regency Suite,"Chicago, IL",2026-01-05,2026-01-14,9,Deluxe,249.35,2244.15,3.0,Credit Card
+BK-10822,Ocean Breeze Inn,"Los Angeles, CA",2026-02-26,2026-03-02,4,Suite,256.4,1025.6,,PayPal
+BK-10823,The Regency Suite,"Chicago, IL",2026-05-11,2026-05-20,9,Deluxe,160.33,1442.97,4.0,PayPal
+BK-10824,Urban Nest Hotel,"New York, NY",2026-02-05,2026-02-10,5,Suite,472.52,2362.6,2.0,Debit Card
+BK-10825,Ocean Breeze Inn,"Los Angeles, CA",2026-03-18,2026-03-20,2,Penthouse,898.78,1797.56,2.0,Credit Card
+BK-10826,Ocean Breeze Inn,"Los Angeles, CA",2026-05-04,2026-05-07,3,Penthouse,1078.17,3234.51,,Credit Card
+BK-10827,The Regency Suite,"Chicago, IL",2026-06-14,2026-06-19,5,Standard,131.16,655.8,5.0,Digital Wallet
+BK-10828,Grand Vista Resort,"Miami, FL",2026-07-19,2026-07-20,1,Suite,337.63,337.63,4.0,Digital Wallet
+BK-10829,Grand Vista Resort,"Miami, FL",2026-07-17,2026-07-21,4,Standard,124.37,497.48,,Digital Wallet
+BK-10830,Grand Vista Resort,"Miami, FL",2026-03-20,2026-03-29,9,Standard,102.35,921.15,5.0,Debit Card
+BK-10831,Ocean Breeze Inn,"Los Angeles, CA",2026-05-09,2026-05-21,12,Deluxe,166.17,1994.04,,Digital Wallet
+BK-10832,Alpine Lodge & Spa,"Denver, CO",2026-07-12,2026-07-22,10,Standard,95.55,955.5,3.0,Digital Wallet
+BK-10833,Urban Nest Hotel,"New York, NY",2026-02-03,2026-02-09,6,Standard,113.31,679.86,,Credit Card
+BK-10834,The Regency Suite,"Chicago, IL",2026-04-13,2026-04-18,5,Standard,107.9,539.5,4.0,Debit Card
+BK-10835,Urban Nest Hotel,"New York, NY",2026-05-04,2026-05-13,9,Deluxe,199.3,1793.7,,Debit Card
+BK-10836,The Regency Suite,"Chicago, IL",2026-06-07,2026-06-19,12,Deluxe,174.99,2099.88,3.0,Digital Wallet
+BK-10837,Ocean Breeze Inn,"Los Angeles, CA",2026-06-25,2026-07-05,10,Standard,87.88,878.8,4.0,Digital Wallet
+BK-10838,Ocean Breeze Inn,"Los Angeles, CA",2026-03-31,2026-04-04,4,Suite,336.79,1347.16,,Credit Card
+BK-10839,Ocean Breeze Inn,"Los Angeles, CA",2026-02-13,2026-02-19,6,Penthouse,936.6,5619.6,4.0,Credit Card
+BK-10840,Urban Nest Hotel,"New York, NY",2026-02-21,2026-03-04,11,Suite,289.84,3188.24,,Credit Card
+BK-10841,Grand Vista Resort,"Miami, FL",2026-07-09,2026-07-10,1,Deluxe,244.95,244.95,2.0,PayPal
+BK-10842,Grand Vista Resort,"Miami, FL",2026-03-29,2026-04-10,12,Standard,101.36,1216.32,4.0,Credit Card
+BK-10843,Ocean Breeze Inn,"Los Angeles, CA",2026-02-23,2026-03-07,12,Deluxe,171.18,2054.16,5.0,PayPal
+BK-10844,The Regency Suite,"Chicago, IL",2026-05-04,2026-05-14,10,Deluxe,219.81,2198.1,,Credit Card
+BK-10845,Alpine Lodge & Spa,"Denver, CO",2026-05-30,2026-06-10,11,Standard,97.88,1076.68,1.0,PayPal
+BK-10846,Urban Nest Hotel,"New York, NY",2026-06-28,2026-07-08,10,Suite,264.22,2642.2,,Credit Card
+BK-10847,Grand Vista Resort,"Miami, FL",2026-04-10,2026-04-21,11,Suite,416.08,4576.88,,PayPal
+BK-10848,Grand Vista Resort,"Miami, FL",2026-01-05,2026-01-10,5,Penthouse,662.59,3312.95,4.0,Credit Card
+BK-10849,Ocean Breeze Inn,"Los Angeles, CA",2026-05-05,2026-05-19,14,Standard,93.05,1302.7,5.0,Digital Wallet
+BK-10850,The Regency Suite,"Chicago, IL",2026-07-02,2026-07-03,1,Standard,97.32,97.32,5.0,PayPal
+BK-10851,Ocean Breeze Inn,"Los Angeles, CA",2026-05-06,2026-05-13,7,Deluxe,152.82,1069.74,,PayPal
+BK-10852,Ocean Breeze Inn,"Los Angeles, CA",2026-06-10,2026-06-15,5,Deluxe,249.6,1248.0,5.0,PayPal
+BK-10853,Grand Vista Resort,"Miami, FL",2026-06-10,2026-06-15,5,Penthouse,1123.39,5616.95,1.0,PayPal
+BK-10854,Urban Nest Hotel,"New York, NY",2026-02-08,2026-02-14,6,Penthouse,960.2,5761.2,1.0,Digital Wallet
+BK-10855,The Regency Suite,"Chicago, IL",2026-06-23,2026-07-03,10,Deluxe,192.32,1923.2,5.0,Debit Card
+BK-10856,Alpine Lodge & Spa,"Denver, CO",2026-03-21,2026-03-31,10,Suite,362.84,3628.4,2.0,Debit Card
+BK-10857,Urban Nest Hotel,"New York, NY",2026-05-29,2026-06-07,9,Deluxe,236.4,2127.6,3.0,Debit Card
+BK-10858,Alpine Lodge & Spa,"Denver, CO",2026-07-17,2026-07-20,3,Deluxe,182.43,547.29,5.0,Credit Card
+BK-10859,Urban Nest Hotel,"New York, NY",2026-03-23,2026-04-06,14,Deluxe,222.98,3121.72,3.0,Digital Wallet
+BK-10860,Alpine Lodge & Spa,"Denver, CO",2026-03-19,2026-03-27,8,Suite,288.84,2310.72,2.0,Credit Card
+BK-10861,Urban Nest Hotel,"New York, NY",2026-02-17,2026-02-18,1,Suite,401.8,401.8,5.0,Debit Card
+BK-10862,The Regency Suite,"Chicago, IL",2026-03-01,2026-03-05,4,Standard,105.15,420.6,,Digital Wallet
+BK-10863,Urban Nest Hotel,"New York, NY",2026-05-09,2026-05-23,14,Penthouse,998.7,13981.8,3.0,Debit Card
+BK-10864,Alpine Lodge & Spa,"Denver, CO",2026-05-06,2026-05-14,8,Deluxe,167.21,1337.68,2.0,Credit Card
+BK-10865,Alpine Lodge & Spa,"Denver, CO",2026-07-15,2026-07-16,1,Suite,487.6,487.6,2.0,Debit Card
+BK-10866,Urban Nest Hotel,"New York, NY",2026-01-17,2026-01-20,3,Penthouse,1107.12,3321.36,4.0,PayPal
+BK-10867,Alpine Lodge & Spa,"Denver, CO",2026-03-05,2026-03-12,7,Penthouse,1043.57,7304.99,5.0,Digital Wallet
+BK-10868,Ocean Breeze Inn,"Los Angeles, CA",2026-04-11,2026-04-21,10,Standard,116.45,1164.5,4.0,Digital Wallet
+BK-10869,Grand Vista Resort,"Miami, FL",2026-03-04,2026-03-13,9,Penthouse,1188.7,10698.3,1.0,Digital Wallet
+BK-10870,The Regency Suite,"Chicago, IL",2026-07-15,2026-07-26,11,Standard,93.29,1026.19,4.0,Digital Wallet
+BK-10871,Ocean Breeze Inn,"Los Angeles, CA",2026-07-18,2026-08-01,14,Suite,365.88,5122.32,4.0,PayPal
+BK-10872,The Regency Suite,"Chicago, IL",2026-01-14,2026-01-26,12,Deluxe,196.89,2362.68,,Digital Wallet
+BK-10873,Grand Vista Resort,"Miami, FL",2026-07-04,2026-07-13,9,Standard,92.58,833.22,5.0,Debit Card
+BK-10874,Alpine Lodge & Spa,"Denver, CO",2026-04-16,2026-04-22,6,Penthouse,518.41,3110.46,4.0,Debit Card
+BK-10875,Alpine Lodge & Spa,"Denver, CO",2026-01-24,2026-01-29,5,Suite,423.24,2116.2,,Debit Card
+BK-10876,Grand Vista Resort,"Miami, FL",2026-01-24,2026-01-26,2,Penthouse,944.22,1888.44,1.0,Digital Wallet
+BK-10877,The Regency Suite,"Chicago, IL",2026-06-06,2026-06-09,3,Penthouse,885.69,2657.07,1.0,Debit Card
+BK-10878,Ocean Breeze Inn,"Los Angeles, CA",2026-05-25,2026-06-08,14,Deluxe,167.05,2338.7,2.0,Debit Card
+BK-10879,Grand Vista Resort,"Miami, FL",2026-04-18,2026-04-23,5,Suite,432.81,2164.05,4.0,PayPal
+BK-10880,Urban Nest Hotel,"New York, NY",2026-01-31,2026-02-03,3,Deluxe,151.35,454.05,3.0,Credit Card
+BK-10881,Alpine Lodge & Spa,"Denver, CO",2026-05-08,2026-05-22,14,Penthouse,880.91,12332.74,1.0,Digital Wallet
+BK-10882,Urban Nest Hotel,"New York, NY",2026-02-25,2026-03-07,10,Penthouse,818.16,8181.6,4.0,Credit Card
+BK-10883,The Regency Suite,"Chicago, IL",2026-06-03,2026-06-04,1,Deluxe,238.33,238.33,3.0,Debit Card
+BK-10884,Grand Vista Resort,"Miami, FL",2026-02-17,2026-02-20,3,Standard,125.73,377.19,1.0,Debit Card
+BK-10885,Grand Vista Resort,"Miami, FL",2026-06-20,2026-06-30,10,Suite,333.45,3334.5,1.0,Credit Card
+BK-10886,Grand Vista Resort,"Miami, FL",2026-04-17,2026-04-20,3,Deluxe,217.54,652.62,5.0,Debit Card
+BK-10887,Alpine Lodge & Spa,"Denver, CO",2026-07-11,2026-07-21,10,Suite,482.94,4829.4,1.0,PayPal
+BK-10888,Ocean Breeze Inn,"Los Angeles, CA",2026-04-05,2026-04-12,7,Standard,133.09,931.63,5.0,Credit Card
+BK-10889,Ocean Breeze Inn,"Los Angeles, CA",2026-05-01,2026-05-04,3,Standard,128.62,385.86,3.0,PayPal
+BK-10890,The Regency Suite,"Chicago, IL",2026-04-16,2026-04-25,9,Deluxe,219.89,1979.01,5.0,Credit Card
+BK-10891,Grand Vista Resort,"Miami, FL",2026-05-27,2026-06-08,12,Standard,113.86,1366.32,,PayPal
+BK-10892,Alpine Lodge & Spa,"Denver, CO",2026-06-05,2026-06-19,14,Suite,315.66,4419.24,5.0,PayPal
+BK-10893,Urban Nest Hotel,"New York, NY",2026-06-07,2026-06-17,10,Penthouse,864.27,8642.7,,Digital Wallet
+BK-10894,Alpine Lodge & Spa,"Denver, CO",2026-02-16,2026-02-26,10,Deluxe,221.15,2211.5,2.0,Credit Card
+BK-10895,Grand Vista Resort,"Miami, FL",2026-01-07,2026-01-15,8,Standard,131.62,1052.96,2.0,Digital Wallet
+BK-10896,Alpine Lodge & Spa,"Denver, CO",2026-01-12,2026-01-18,6,Suite,390.54,2343.24,,Debit Card
+BK-10897,Grand Vista Resort,"Miami, FL",2026-06-13,2026-06-17,4,Suite,314.35,1257.4,1.0,PayPal
+BK-10898,Ocean Breeze Inn,"Los Angeles, CA",2026-05-10,2026-05-19,9,Suite,441.99,3977.91,1.0,PayPal
+BK-10899,Ocean Breeze Inn,"Los Angeles, CA",2026-04-12,2026-04-24,12,Standard,138.24,1658.88,2.0,PayPal
+BK-10900,Ocean Breeze Inn,"Los Angeles, CA",2026-06-22,2026-06-30,8,Penthouse,1058.28,8466.24,,Debit Card
+BK-10901,Alpine Lodge & Spa,"Denver, CO",2026-02-09,2026-02-20,11,Penthouse,1124.55,12370.05,5.0,PayPal
+BK-10902,Alpine Lodge & Spa,"Denver, CO",2026-07-20,2026-08-03,14,Penthouse,1149.53,16093.42,1.0,PayPal
+BK-10903,The Regency Suite,"Chicago, IL",2026-07-05,2026-07-16,11,Suite,389.24,4281.64,1.0,Debit Card
+BK-10904,The Regency Suite,"Chicago, IL",2026-06-25,2026-07-01,6,Suite,267.49,1604.94,2.0,PayPal
+BK-10905,Grand Vista Resort,"Miami, FL",2026-03-28,2026-04-04,7,Deluxe,207.53,1452.71,4.0,Debit Card
+BK-10906,The Regency Suite,"Chicago, IL",2026-01-30,2026-02-13,14,Suite,426.61,5972.54,3.0,Credit Card
+BK-10907,Ocean Breeze Inn,"Los Angeles, CA",2026-04-16,2026-04-18,2,Penthouse,1114.06,2228.12,3.0,Digital Wallet
+BK-10908,Ocean Breeze Inn,"Los Angeles, CA",2026-02-25,2026-03-06,9,Suite,294.58,2651.22,3.0,Credit Card
+BK-10909,Urban Nest Hotel,"New York, NY",2026-01-24,2026-02-01,8,Standard,135.93,1087.44,5.0,Debit Card
+BK-10910,Urban Nest Hotel,"New York, NY",2026-03-29,2026-04-06,8,Suite,444.11,3552.88,2.0,Credit Card
+BK-10911,The Regency Suite,"Chicago, IL",2026-06-23,2026-06-26,3,Deluxe,222.73,668.19,4.0,Digital Wallet
+BK-10912,The Regency Suite,"Chicago, IL",2026-01-30,2026-01-31,1,Suite,483.15,483.15,,Credit Card
+BK-10913,Ocean Breeze Inn,"Los Angeles, CA",2026-04-30,2026-05-01,1,Standard,116.44,116.44,,PayPal
+BK-10914,Grand Vista Resort,"Miami, FL",2026-05-28,2026-06-10,13,Suite,410.07,5330.91,2.0,PayPal
+BK-10915,Urban Nest Hotel,"New York, NY",2026-02-19,2026-02-24,5,Suite,383.54,1917.7,4.0,Credit Card
+BK-10916,Ocean Breeze Inn,"Los Angeles, CA",2026-02-08,2026-02-11,3,Suite,279.5,838.5,5.0,Credit Card
+BK-10917,Urban Nest Hotel,"New York, NY",2026-05-19,2026-05-25,6,Suite,318.49,1910.94,,PayPal
+BK-10918,The Regency Suite,"Chicago, IL",2026-03-04,2026-03-07,3,Standard,101.8,305.4,3.0,Digital Wallet
+BK-10919,Grand Vista Resort,"Miami, FL",2026-02-03,2026-02-04,1,Penthouse,1132.4,1132.4,1.0,Credit Card
+BK-10920,Alpine Lodge & Spa,"Denver, CO",2026-01-14,2026-01-16,2,Penthouse,774.95,1549.9,,Digital Wallet
+BK-10921,The Regency Suite,"Chicago, IL",2026-04-02,2026-04-07,5,Suite,454.54,2272.7,,Credit Card
+BK-10922,Alpine Lodge & Spa,"Denver, CO",2026-05-26,2026-05-29,3,Standard,136.9,410.7,,Digital Wallet
+BK-10923,Grand Vista Resort,"Miami, FL",2026-04-27,2026-05-02,5,Penthouse,829.91,4149.55,2.0,Debit Card
+BK-10924,The Regency Suite,"Chicago, IL",2026-03-08,2026-03-14,6,Penthouse,629.16,3774.96,,PayPal
+BK-10925,Ocean Breeze Inn,"Los Angeles, CA",2026-04-27,2026-05-05,8,Standard,84.58,676.64,1.0,PayPal
+BK-10926,Alpine Lodge & Spa,"Denver, CO",2026-04-29,2026-05-13,14,Deluxe,178.94,2505.16,3.0,Debit Card
+BK-10927,The Regency Suite,"Chicago, IL",2026-01-27,2026-02-03,7,Standard,102.81,719.67,,Credit Card
+BK-10928,Ocean Breeze Inn,"Los Angeles, CA",2026-05-17,2026-05-25,8,Penthouse,913.78,7310.24,2.0,Debit Card
+BK-10929,The Regency Suite,"Chicago, IL",2026-02-10,2026-02-18,8,Penthouse,547.18,4377.44,2.0,Digital Wallet
+BK-10930,Alpine Lodge & Spa,"Denver, CO",2026-05-26,2026-06-08,13,Suite,386.59,5025.67,2.0,Debit Card
+BK-10931,Grand Vista Resort,"Miami, FL",2026-07-09,2026-07-21,12,Penthouse,580.91,6970.92,5.0,Digital Wallet
+BK-10932,Ocean Breeze Inn,"Los Angeles, CA",2026-05-23,2026-05-25,2,Penthouse,624.15,1248.3,4.0,Credit Card
+BK-10933,The Regency Suite,"Chicago, IL",2026-01-28,2026-02-08,11,Penthouse,729.86,8028.46,,Credit Card
+BK-10934,Grand Vista Resort,"Miami, FL",2026-02-25,2026-03-11,14,Deluxe,238.84,3343.76,,Credit Card
+BK-10935,Urban Nest Hotel,"New York, NY",2026-06-19,2026-06-22,3,Penthouse,872.35,2617.05,4.0,Digital Wallet
+BK-10936,Urban Nest Hotel,"New York, NY",2026-02-22,2026-03-05,11,Suite,325.63,3581.93,,PayPal
+BK-10937,Alpine Lodge & Spa,"Denver, CO",2026-07-03,2026-07-09,6,Standard,120.79,724.74,5.0,Digital Wallet
+BK-10938,Urban Nest Hotel,"New York, NY",2026-03-17,2026-03-18,1,Suite,475.37,475.37,1.0,Credit Card
+BK-10939,The Regency Suite,"Chicago, IL",2026-04-02,2026-04-04,2,Suite,466.55,933.1,2.0,Digital Wallet
+BK-10940,The Regency Suite,"Chicago, IL",2026-04-11,2026-04-22,11,Suite,428.23,4710.53,4.0,Digital Wallet
+BK-10941,Alpine Lodge & Spa,"Denver, CO",2026-05-20,2026-05-24,4,Deluxe,198.01,792.04,2.0,Digital Wallet
+BK-10942,Ocean Breeze Inn,"Los Angeles, CA",2026-04-17,2026-04-20,3,Suite,499.37,1498.11,,Debit Card
+BK-10943,Urban Nest Hotel,"New York, NY",2026-01-03,2026-01-05,2,Standard,90.08,180.16,4.0,Digital Wallet
+BK-10944,Urban Nest Hotel,"New York, NY",2026-01-22,2026-01-25,3,Penthouse,1102.25,3306.75,,Digital Wallet
+BK-10945,The Regency Suite,"Chicago, IL",2026-02-16,2026-02-24,8,Penthouse,886.88,7095.04,4.0,Digital Wallet
+BK-10946,Ocean Breeze Inn,"Los Angeles, CA",2026-02-27,2026-03-02,3,Penthouse,923.6,2770.8,5.0,Digital Wallet
+BK-10947,Urban Nest Hotel,"New York, NY",2026-07-02,2026-07-11,9,Suite,353.3,3179.7,5.0,PayPal
+BK-10948,Grand Vista Resort,"Miami, FL",2026-01-10,2026-01-20,10,Penthouse,993.71,9937.1,1.0,Digital Wallet
+BK-10949,Grand Vista Resort,"Miami, FL",2026-02-06,2026-02-18,12,Suite,366.77,4401.24,1.0,Credit Card
+BK-10950,Urban Nest Hotel,"New York, NY",2026-05-01,2026-05-12,11,Standard,127.89,1406.79,5.0,PayPal
+BK-10951,The Regency Suite,"Chicago, IL",2026-01-14,2026-01-20,6,Standard,112.82,676.92,5.0,Digital Wallet
+BK-10952,The Regency Suite,"Chicago, IL",2026-07-07,2026-07-13,6,Penthouse,747.69,4486.14,3.0,PayPal
+BK-10953,Urban Nest Hotel,"New York, NY",2026-01-10,2026-01-22,12,Suite,432.02,5184.24,5.0,PayPal
+BK-10954,Grand Vista Resort,"Miami, FL",2026-06-11,2026-06-19,8,Deluxe,207.71,1661.68,,PayPal
+BK-10955,The Regency Suite,"Chicago, IL",2026-01-07,2026-01-12,5,Penthouse,558.67,2793.35,5.0,Credit Card
+BK-10956,Ocean Breeze Inn,"Los Angeles, CA",2026-03-06,2026-03-09,3,Suite,319.53,958.59,3.0,Credit Card
+BK-10957,Grand Vista Resort,"Miami, FL",2026-06-04,2026-06-07,3,Deluxe,216.26,648.78,3.0,Debit Card
+BK-10958,Ocean Breeze Inn,"Los Angeles, CA",2026-07-20,2026-08-01,12,Deluxe,199.01,2388.12,5.0,Credit Card
+BK-10959,Ocean Breeze Inn,"Los Angeles, CA",2026-01-22,2026-01-25,3,Deluxe,233.92,701.76,4.0,Digital Wallet
+BK-10960,Urban Nest Hotel,"New York, NY",2026-06-19,2026-06-27,8,Deluxe,171.87,1374.96,,PayPal
+BK-10961,Grand Vista Resort,"Miami, FL",2026-06-14,2026-06-19,5,Standard,83.68,418.4,4.0,Digital Wallet
+BK-10962,Alpine Lodge & Spa,"Denver, CO",2026-03-19,2026-03-27,8,Deluxe,188.6,1508.8,,Digital Wallet
+BK-10963,Alpine Lodge & Spa,"Denver, CO",2026-03-09,2026-03-12,3,Penthouse,509.29,1527.87,4.0,Digital Wallet
+BK-10964,Ocean Breeze Inn,"Los Angeles, CA",2026-05-16,2026-05-27,11,Standard,86.82,955.02,5.0,PayPal
+BK-10965,Alpine Lodge & Spa,"Denver, CO",2026-06-06,2026-06-17,11,Suite,334.41,3678.51,3.0,Credit Card
+BK-10966,Ocean Breeze Inn,"Los Angeles, CA",2026-06-17,2026-06-27,10,Penthouse,823.31,8233.1,,Debit Card
+BK-10967,The Regency Suite,"Chicago, IL",2026-07-17,2026-07-21,4,Suite,419.75,1679.0,2.0,PayPal
+BK-10968,The Regency Suite,"Chicago, IL",2026-01-03,2026-01-14,11,Standard,138.22,1520.42,1.0,Digital Wallet
+BK-10969,Grand Vista Resort,"Miami, FL",2026-05-15,2026-05-17,2,Penthouse,746.71,1493.42,,PayPal
+BK-10970,Ocean Breeze Inn,"Los Angeles, CA",2026-02-19,2026-02-20,1,Standard,123.36,123.36,1.0,Debit Card
+BK-10971,The Regency Suite,"Chicago, IL",2026-06-13,2026-06-15,2,Standard,86.05,172.1,5.0,Debit Card
+BK-10972,Alpine Lodge & Spa,"Denver, CO",2026-06-18,2026-07-01,13,Deluxe,239.7,3116.1,,Debit Card
+BK-10973,Ocean Breeze Inn,"Los Angeles, CA",2026-03-17,2026-03-25,8,Standard,124.71,997.68,3.0,Digital Wallet
+BK-10974,Ocean Breeze Inn,"Los Angeles, CA",2026-03-07,2026-03-10,3,Standard,99.41,298.23,1.0,Digital Wallet
+BK-10975,Alpine Lodge & Spa,"Denver, CO",2026-03-27,2026-03-28,1,Suite,488.95,488.95,3.0,Debit Card
+BK-10976,Alpine Lodge & Spa,"Denver, CO",2026-01-18,2026-01-26,8,Deluxe,211.42,1691.36,2.0,Digital Wallet
+BK-10977,Grand Vista Resort,"Miami, FL",2026-02-06,2026-02-15,9,Penthouse,653.65,5882.85,,Credit Card
+BK-10978,Alpine Lodge & Spa,"Denver, CO",2026-07-03,2026-07-08,5,Standard,82.44,412.2,1.0,PayPal
+BK-10979,Alpine Lodge & Spa,"Denver, CO",2026-01-05,2026-01-13,8,Deluxe,215.63,1725.04,1.0,Credit Card
+BK-10980,Alpine Lodge & Spa,"Denver, CO",2026-03-10,2026-03-13,3,Suite,476.25,1428.75,5.0,Credit Card
+BK-10981,The Regency Suite,"Chicago, IL",2026-07-01,2026-07-14,13,Penthouse,835.22,10857.86,4.0,Credit Card
+BK-10982,The Regency Suite,"Chicago, IL",2026-02-27,2026-02-28,1,Penthouse,1167.95,1167.95,4.0,Credit Card
+BK-10983,The Regency Suite,"Chicago, IL",2026-05-18,2026-05-24,6,Suite,420.78,2524.68,4.0,Credit Card
+BK-10984,Grand Vista Resort,"Miami, FL",2026-04-04,2026-04-13,9,Suite,271.03,2439.27,4.0,PayPal
+BK-10985,Urban Nest Hotel,"New York, NY",2026-02-15,2026-02-24,9,Standard,147.73,1329.57,,Debit Card
+BK-10986,Ocean Breeze Inn,"Los Angeles, CA",2026-06-28,2026-07-05,7,Standard,124.14,868.98,3.0,Digital Wallet
+BK-10987,Grand Vista Resort,"Miami, FL",2026-06-11,2026-06-19,8,Deluxe,164.85,1318.8,2.0,Credit Card
+BK-10988,The Regency Suite,"Chicago, IL",2026-03-03,2026-03-11,8,Penthouse,545.03,4360.24,5.0,PayPal
+BK-10989,Alpine Lodge & Spa,"Denver, CO",2026-05-17,2026-05-31,14,Penthouse,1176.64,16472.96,1.0,Credit Card
+BK-10990,Ocean Breeze Inn,"Los Angeles, CA",2026-01-15,2026-01-21,6,Standard,108.39,650.34,2.0,Digital Wallet
+BK-10991,The Regency Suite,"Chicago, IL",2026-02-08,2026-02-20,12,Deluxe,242.56,2910.72,1.0,Debit Card
+BK-10992,Alpine Lodge & Spa,"Denver, CO",2026-06-17,2026-06-18,1,Penthouse,1135.12,1135.12,5.0,Credit Card
+BK-10993,Urban Nest Hotel,"New York, NY",2026-06-29,2026-07-10,11,Deluxe,152.42,1676.62,,Credit Card
+BK-10994,Ocean Breeze Inn,"Los Angeles, CA",2026-01-25,2026-02-02,8,Deluxe,233.7,1869.6,1.0,Credit Card
+BK-10995,Grand Vista Resort,"Miami, FL",2026-05-08,2026-05-18,10,Deluxe,157.25,1572.5,2.0,Digital Wallet
+BK-10996,Ocean Breeze Inn,"Los Angeles, CA",2026-07-08,2026-07-19,11,Penthouse,727.64,8004.04,,Debit Card
+BK-10997,Ocean Breeze Inn,"Los Angeles, CA",2026-02-24,2026-03-09,13,Standard,121.52,1579.76,3.0,Credit Card
+BK-10998,Grand Vista Resort,"Miami, FL",2026-03-12,2026-03-15,3,Penthouse,618.47,1855.41,3.0,Debit Card
+BK-10999,Alpine Lodge & Spa,"Denver, CO",2026-03-04,2026-03-14,10,Standard,89.34,893.4,,Digital Wallet
